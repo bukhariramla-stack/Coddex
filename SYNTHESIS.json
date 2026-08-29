@@ -1,0 +1,4422 @@
+{
+  "as_of": "2026-08-29T12:00:00+05:30",
+  "primary_clusters": [
+    "jyotisha",
+    "western",
+    "sinic (BaZi + Zi Wei = ONE vote)"
+  ],
+  "non_voting_overlays": [
+    "maya",
+    "tibetan"
+  ],
+  "domains": {
+    "D1": "Self / identity / body / disposition",
+    "D2": "Career / status / public role",
+    "D3": "Wealth / income / gains",
+    "D4": "Partnership / marriage / one-to-one bonds",
+    "D5": "Family / roots / home / property",
+    "D6": "Children / creation / output",
+    "D7": "Health / routine / daily work / adversity",
+    "D8": "Mind / education / craft / communication",
+    "D9": "Fortune / worldview / spirituality / withdrawal"
+  },
+  "mapping_registry": {
+    "rules": {
+      "JY-OCC": "Jyotisha: a graha occupies a whole-sign bhava -> prominence in that bhava's domain. Polarity from the graha's natural benefic/malefic class AND its computed dignity.",
+      "JY-LORD": "Jyotisha: the lord of a bhava, wherever it sits, carries that bhava's domain. Polarity from the lord's dignity, combustion and retrogradation.",
+      "JY-D9": "Jyotisha: D9 Navamsa placement -> D4 only. Applied ONLY if the D9 result is stable across the uncertainty ensemble.",
+      "JY-D10": "Jyotisha: D10 Dashamsa placement -> D2 only. Applied ONLY if the D10 result is stable across the uncertainty ensemble.",
+      "JY-YOGA": "Jyotisha: a yoga from the declared whitelist -> the domain(s) named in its own entry.",
+      "JY-NAK": "Jyotisha: Moon and Lagna nakshatra -> D1 (disposition) only. Never a domain outcome.",
+      "W-OCC": "Western: a traditional planet occupies a whole-sign house -> prominence in that domain. Polarity from essential dignity + sect status + solar visibility.",
+      "W-LORD": "Western: the domicile lord of a house, wherever it sits -> that house's domain. Polarity from its dignity, sect and angularity.",
+      "W-LOT": "Western: the Lot of Fortune's house -> that domain (embodied fortune); the Lot of Spirit's house -> that domain (chosen action).",
+      "W-ASP": "Western: a Ptolemaic aspect within 3° between two domain-bearing significators -> modifies polarity only. It never creates prominence on its own.",
+      "BZ-TG": "BaZi: the weighted Ten-God category census -> its mapped domain. Prominence from the share of total weight; polarity from Day-Master strength relative to that category.",
+      "BZ-PILLAR": "BaZi: a pillar's branch and its hidden stems -> that pillar's life area.",
+      "BZ-STRUCT": "BaZi: a branch interaction (clash / harm / punishment / combination) touching a pillar -> that pillar's domain, polarity mixed-to-challenging.",
+      "ZW-MAJOR": "Zi Wei: a major star in a palace -> that palace's domain. Prominence from the star's brightness/temple grade; polarity from the star's class and any 四化 on it.",
+      "ZW-SIHUA": "Zi Wei: a Four-Transformation lands in a palace -> that palace's domain. 禄/权/科 supportive, 忌 challenging.",
+      "ZW-EMPTY": "Zi Wei: a palace with no major star -> NOT a negative. Recorded as 'borrows from the opposite palace' and given prominence 'low', polarity 'neutral'.",
+      "TIMING-JY": "Chronology: a Vimshottari period lord activates the domains of the houses it owns and the house it occupies.",
+      "TIMING-W": "Chronology: the profected house's domain is activated; the lord of the year's natal house adds a second domain.",
+      "TIMING-BZ": "Chronology: a Da Yun / annual pillar's Ten-God category activates its mapped domain.",
+      "TIMING-ZW": "Chronology: the decadal and annual 命宫 palace, and where that period's 四化 land, activate those palaces' domains."
+    },
+    "house_domain": {
+      "1": "D1",
+      "2": "D3",
+      "3": "D8",
+      "4": "D5",
+      "5": "D6",
+      "6": "D7",
+      "7": "D4",
+      "8": "D7",
+      "9": "D9",
+      "10": "D2",
+      "11": "D3",
+      "12": "D9"
+    },
+    "house_domain_notes": {
+      "3": "3rd -> D8: initiative, hands, near communication. (Its classical sibling signification is not carried into a nine-domain scheme.)",
+      "8": "8th -> D7: crisis, chronic matters, other people's resources routed to the adversity domain. Deliberately NOT routed to D3, to avoid inflating the wealth domain.",
+      "12": "12th -> D9: loss, retreat, foreign residence, moksha.",
+      "11": "11th -> D3: gains and networks routed to wealth, not to partnership."
+    },
+    "palace_domain": {
+      "命宫": "D1",
+      "兄弟": "D5",
+      "夫妻": "D4",
+      "子女": "D6",
+      "财帛": "D3",
+      "疾厄": "D7",
+      "迁移": "D1",
+      "仆役": "D2",
+      "官禄": "D2",
+      "田宅": "D5",
+      "福德": "D9",
+      "父母": "D5"
+    },
+    "palace_domain_notes": {
+      "迁移": "Migration/outer environment -> D1 (the self as it appears away from home), NOT D2.",
+      "仆役": "Friends/subordinates -> D2 (working network). A defensible alternative is D4; that alternative is recorded here and NOT used, so the choice is visible rather than hidden.",
+      "父母": "Parents -> D5 (roots). Its secondary 'documents/authority' reading is not used."
+    },
+    "ten_god_domain": {
+      "self": [
+        "D1",
+        "peers, self-assertion, autonomy"
+      ],
+      "resource": [
+        "D8",
+        "learning, mentors, absorption, credentials"
+      ],
+      "output": [
+        "D6",
+        "what is produced and expressed"
+      ],
+      "wealth": [
+        "D3",
+        "income, resources handled, material grip"
+      ],
+      "officer": [
+        "D2",
+        "structure, office, being answerable, status"
+      ]
+    },
+    "pillar_domain": {
+      "year": "D5",
+      "month": "D2",
+      "day": "D4",
+      "hour": "D6"
+    },
+    "yoga_domain": {
+      "Chandra-Mangala": [
+        [
+          "D3"
+        ],
+        "mixed",
+        "classically linked to earning drive; classical sources ALSO warn of abrasiveness, so polarity is mixed, not positive"
+      ],
+      "Sunapha": [
+        [
+          "D3",
+          "D1"
+        ],
+        "supportive",
+        "planet in the 2nd from the Moon"
+      ],
+      "Anapha": [
+        [
+          "D1"
+        ],
+        "supportive",
+        "planet in the 12th from the Moon"
+      ],
+      "Durudhura": [
+        [
+          "D1",
+          "D3"
+        ],
+        "supportive",
+        "both flanks of the Moon occupied"
+      ],
+      "Kemadruma": [
+        [
+          "D1"
+        ],
+        "challenging",
+        "both flanks of the Moon empty"
+      ],
+      "Gajakesari": [
+        [
+          "D1",
+          "D9"
+        ],
+        "supportive",
+        "Jupiter in a kendra from the Moon"
+      ],
+      "Budha-Aditya": [
+        [
+          "D8"
+        ],
+        "supportive",
+        "Sun and Mercury co-present"
+      ],
+      "Ruchaka (Pancha Mahapurusha)": [
+        [
+          "D1",
+          "D2"
+        ],
+        "supportive",
+        ""
+      ],
+      "Bhadra (Pancha Mahapurusha)": [
+        [
+          "D8",
+          "D2"
+        ],
+        "supportive",
+        ""
+      ],
+      "Hamsa (Pancha Mahapurusha)": [
+        [
+          "D9",
+          "D1"
+        ],
+        "supportive",
+        ""
+      ],
+      "Malavya (Pancha Mahapurusha)": [
+        [
+          "D4",
+          "D1"
+        ],
+        "supportive",
+        ""
+      ],
+      "Sasa (Pancha Mahapurusha)": [
+        [
+          "D2",
+          "D1"
+        ],
+        "supportive",
+        ""
+      ],
+      "Raja yoga": [
+        [
+          "D2",
+          "D1"
+        ],
+        "supportive",
+        "kendra lord + trikona lord co-present"
+      ],
+      "Dhana yoga": [
+        [
+          "D3"
+        ],
+        "supportive",
+        "2nd lord + 11th lord co-present"
+      ],
+      "Viparita Raja yoga - Harsha": [
+        [
+          "D7"
+        ],
+        "mixed",
+        "gain arriving THROUGH difficulty, not instead of it"
+      ],
+      "Viparita Raja yoga - Sarala": [
+        [
+          "D7"
+        ],
+        "mixed",
+        "gain arriving THROUGH difficulty, not instead of it"
+      ],
+      "Viparita Raja yoga - Vimala": [
+        [
+          "D7",
+          "D9"
+        ],
+        "mixed",
+        "gain arriving THROUGH difficulty"
+      ],
+      "Neechabhanga": [
+        [
+          "D1"
+        ],
+        "mixed",
+        "cancellation of debility is a repair, not an elevation"
+      ]
+    }
+  },
+  "projections": [
+    {
+      "domain": "D3",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "bhava 2 (Vrishabha) occupied by Jupiter, Saturn: Jupiter in Vrishabha 13°11'13.4\" (neutral, retrograde); Saturn in Vrishabha 3°28'05.0\" (neutral, retrograde)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D8",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "bhava 3 (Mithuna) occupied by Rahu: Rahu in Mithuna 22°48'36.5\" (school_dependent, retrograde)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D7",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "bhava 6 (Kanya) occupied by Moon, Mars: Moon in Kanya 11°30'29.2\" (neutral); Mars in Kanya 16°47'42.4\" (neutral)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D4",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "bhava 7 (Tula) occupied by Mercury: Mercury in Tula 17°41'32.0\" (neutral)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D7",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "bhava 8 (Vrischika) occupied by Sun: Sun in Vrischika 5°34'45.8\" (neutral)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D9",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "bhava 9 (Dhanu) occupied by Venus, Ketu: Venus in Dhanu 16°08'58.9\" (neutral); Ketu in Dhanu 22°48'36.5\" (school_dependent, retrograde)",
+      "mapping_rule": "JY-OCC"
+    },
+    {
+      "domain": "D1",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 1 is Mars, placed in Kanya 16°47'42.4\", bhava 6, dignity=neutral - and it falls in the 6th (dusthana), which classical rule treats as weakening what it rules",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D3",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 2 is Venus, placed in Dhanu 16°08'58.9\", bhava 9, dignity=neutral",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D8",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 3 is Mercury, placed in Tula 17°41'32.0\", bhava 7, dignity=neutral",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D5",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 4 is Moon, placed in Kanya 11°30'29.2\", bhava 6, dignity=neutral - and it falls in the 6th (dusthana), which classical rule treats as weakening what it rules",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D6",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 5 is Sun, placed in Vrischika 5°34'45.8\", bhava 8, dignity=neutral - and it falls in the 8th (dusthana), which classical rule treats as weakening what it rules",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D7",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 6 is Mercury, placed in Tula 17°41'32.0\", bhava 7, dignity=neutral",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D4",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 7 is Venus, placed in Dhanu 16°08'58.9\", bhava 9, dignity=neutral",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D7",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 8 is Mars, placed in Kanya 16°47'42.4\", bhava 6, dignity=neutral",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D9",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 9 is Jupiter, placed in Vrishabha 13°11'13.4\", bhava 2, dignity=neutral, retrograde",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D2",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 10 is Saturn, placed in Vrishabha 3°28'05.0\", bhava 2, dignity=neutral, retrograde",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D3",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 11 is Saturn, placed in Vrishabha 3°28'05.0\", bhava 2, dignity=neutral, retrograde",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D9",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "lord of bhava 12 is Jupiter, placed in Vrishabha 13°11'13.4\", bhava 2, dignity=neutral, retrograde",
+      "mapping_rule": "JY-LORD"
+    },
+    {
+      "domain": "D4",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "low",
+      "basis": "D9 Navamsa lagna Tula; 7th from D9 lagna occupied by ['Moon', 'Jupiter', 'Rahu']; Venus (karaka) in D9 Simha (house 11 from D9 lagna). D9 lagna flips to ['Kanya', 'Tula'] at +/-5 min.",
+      "mapping_rule": "JY-D9"
+    },
+    {
+      "domain": "D2",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "low",
+      "basis": "D10 Dashamsa lagna Tula; 10th from D10 lagna occupied by ['Ketu']. NOTE: the D10 lagna sits only 0.65 deg (~2.4 minutes of birth time) from the next division and flips to ['Tula', 'Vrischika'] at +/-5 min - the single most fragile datum in this chart.",
+      "mapping_rule": "JY-D10"
+    },
+    {
+      "domain": "D3",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "Chandra-Mangala: Moon and Mars occupy the same sign (strict conjunction form only). SATISFIED BY: Moon Kanya / Mars Kanya [classically linked to earning drive; classical sources ALSO warn of abrasiveness, so polarity is mixed, not positive]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D3",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Sunapha: A planet other than the Sun/nodes occupies the 2nd sign from the Moon. SATISFIED BY: 2nd from Moon: ['Mercury'] [planet in the 2nd from the Moon]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D1",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Sunapha: A planet other than the Sun/nodes occupies the 2nd sign from the Moon. SATISFIED BY: 2nd from Moon: ['Mercury'] [planet in the 2nd from the Moon]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D2",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Raja yoga (Saturn+Jupiter): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Saturn and Jupiter both in Vrishabha (house 2). Full house-lordships: Saturn owns [10, 11], Jupiter owns [9, 12] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D1",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Raja yoga (Saturn+Jupiter): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Saturn and Jupiter both in Vrishabha (house 2). Full house-lordships: Saturn owns [10, 11], Jupiter owns [9, 12] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D2",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Raja yoga (Moon+Mars): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Moon and Mars both in Kanya (house 6). Full house-lordships: Moon owns [4], Mars owns [1, 8] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D1",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Raja yoga (Moon+Mars): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Moon and Mars both in Kanya (house 6). Full house-lordships: Moon owns [4], Mars owns [1, 8] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D7",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "Viparita Raja yoga - Sarala: The lord of the 8th house is itself placed in the 6th, 8th or 12th house. SATISFIED BY: 8th lord Mars in house 6 (Kanya) [gain arriving THROUGH difficulty, not instead of it]",
+      "mapping_rule": "JY-YOGA"
+    },
+    {
+      "domain": "D1",
+      "system": "jyotisha",
+      "cluster": "jyotisha",
+      "prominence": "medium",
+      "polarity": "neutral",
+      "confidence": "high",
+      "basis": "Lagna Mesha 20°20'48.3\", nakshatra Bharani pada 3 (lord Venus); Moon in Hasta (lord Moon). Disposition marker only - carries no outcome claim.",
+      "mapping_rule": "JY-NAK"
+    },
+    {
+      "domain": "D1",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "whole-sign house 1 (Taurus) occupied by Saturn: Saturn in Taurus 27°19'57.6\" [own face, of the sect in favour, retrograde]",
+      "mapping_rule": "W-OCC"
+    },
+    {
+      "domain": "D3",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "whole-sign house 2 (Gemini) occupied by Jupiter: Jupiter in Gemini 7°03'06.0\" [detriment, of the sect in favour, retrograde]",
+      "mapping_rule": "W-OCC"
+    },
+    {
+      "domain": "D7",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "whole-sign house 6 (Libra) occupied by Moon, Mars: Moon in Libra 5°22'21.8\" [own face, contrary to sect]; Mars in Libra 10°39'34.9\" [detriment, contrary to sect]",
+      "mapping_rule": "W-OCC"
+    },
+    {
+      "domain": "D4",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "high",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "whole-sign house 7 (Scorpio) occupied by Sun, Mercury: Sun in Scorpio 29°26'38.4\" [peregrine (no major dignity in its own place), of the sect in favour]; Mercury in Scorpio 11°33'24.6\" [own bound, of the sect in favour]",
+      "mapping_rule": "W-OCC"
+    },
+    {
+      "domain": "D9",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "whole-sign house 9 (Capricorn) occupied by Venus: Venus in Capricorn 10°00'51.4\" [triplicity (in sect), contrary to sect]",
+      "mapping_rule": "W-OCC"
+    },
+    {
+      "domain": "D1",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "ruler of house 1 is Venus in Capricorn 10°00'51.4\", house 9, triplicity (in sect), contrary to sect",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D3",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "ruler of house 2 is Mercury in Scorpio 11°33'24.6\", house 7, own bound, of the sect in favour",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D8",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "ruler of house 3 is Moon in Libra 5°22'21.8\", house 6, own face, contrary to sect - and it is cadent/averse in the 6th",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D5",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "ruler of house 4 is Sun in Scorpio 29°26'38.4\", house 7, peregrine (no major dignity in its own place), of the sect in favour",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D6",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "ruler of house 5 is Mercury in Scorpio 11°33'24.6\", house 7, own bound, of the sect in favour",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D7",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "ruler of house 6 is Venus in Capricorn 10°00'51.4\", house 9, triplicity (in sect), contrary to sect",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D4",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "ruler of house 7 is Mars in Libra 10°39'34.9\", house 6, detriment, contrary to sect - and it is cadent/averse in the 6th",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D7",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "ruler of house 8 is Jupiter in Gemini 7°03'06.0\", house 2, detriment, of the sect in favour, retrograde",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D9",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "ruler of house 9 is Saturn in Taurus 27°19'57.6\", house 1, own face, of the sect in favour, retrograde",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D2",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "ruler of house 10 is Saturn in Taurus 27°19'57.6\", house 1, own face, of the sect in favour, retrograde",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D3",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "ruler of house 11 is Jupiter in Gemini 7°03'06.0\", house 2, detriment, of the sect in favour, retrograde",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D9",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "ruler of house 12 is Mars in Libra 10°39'34.9\", house 6, detriment, contrary to sect",
+      "mapping_rule": "W-LORD"
+    },
+    {
+      "domain": "D3",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "Lot of Fortune at Pisces 20°08'41.9\", whole-sign house 11; its ruler Jupiter is in house 2 (detriment). Formula: day: Asc + Moon - Sun | sect applied: day",
+      "mapping_rule": "W-LOT"
+    },
+    {
+      "domain": "D8",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "high",
+      "basis": "Lot of Spirit at Cancer 8°17'15.1\", whole-sign house 3; its ruler Moon is in house 6 (own face). Formula: day: Asc + Sun - Moon | sect applied: day",
+      "mapping_rule": "W-LOT"
+    },
+    {
+      "domain": "D9",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "Venus square Mars, orb 0.65 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D7",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "Venus square Mars, orb 0.65 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D4",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Mercury sextile Venus, orb 1.54 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D9",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Mercury sextile Venus, orb 1.54 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D7",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Moon trine Jupiter, orb 1.68 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D3",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "high",
+      "basis": "Moon trine Jupiter, orb 1.68 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D4",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "Sun opposition Saturn, orb 2.11 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D1",
+      "system": "western",
+      "cluster": "western",
+      "prominence": "low",
+      "polarity": "challenging",
+      "confidence": "high",
+      "basis": "Sun opposition Saturn, orb 2.11 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+      "mapping_rule": "W-ASP"
+    },
+    {
+      "domain": "D8",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "Ten-God category 'resource' (learning, mentors, absorption, credentials) carries 2.60 of 7.00 weighted units (37%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); Day Master already computes as STRONG, so more support is treated as excess, not as benefit. SCHOOL-DEPENDENT rule set.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D9",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "secondary routing of Ten-God category 'resource' (2.60 units) declared in the registry.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D2",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "Ten-God category 'officer' (structure, office, being answerable, status) carries 1.40 of 7.00 weighted units (20%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D3",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "Ten-God category 'wealth' (income, resources handled, material grip) carries 1.20 of 7.00 weighted units (17%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D1",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "Ten-God category 'self' (peers, self-assertion, autonomy) carries 1.10 of 7.00 weighted units (16%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); Day Master already computes as STRONG, so more support is treated as excess, not as benefit. SCHOOL-DEPENDENT rule set.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D6",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "Ten-God category 'output' (what is produced and expressed) carries 0.70 of 7.00 weighted units (10%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+      "mapping_rule": "BZ-TG"
+    },
+    {
+      "domain": "D5",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "year pillar 庚辰 (Geng-Chen, Dragon); stem Ten God = Zheng Yin (Direct Resource); hidden: 戊 Zheng Guan (w=0.6), 乙 Shi Shen (w=0.2), 癸 Bi Jian (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+      "mapping_rule": "BZ-PILLAR"
+    },
+    {
+      "domain": "D2",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "month pillar 丁亥 (Ding-Hai, Pig); stem Ten God = Pian Cai (Indirect Wealth); hidden: 壬 Jie Cai (w=0.7), 甲 Shang Guan (w=0.3). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+      "mapping_rule": "BZ-PILLAR"
+    },
+    {
+      "domain": "D4",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "day pillar 癸未 (Gui-Wei, Goat); stem Ten God = Day Master (self); hidden: 己 Qi Sha (w=0.6), 丁 Pian Cai (w=0.2), 乙 Shi Shen (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+      "mapping_rule": "BZ-PILLAR"
+    },
+    {
+      "domain": "D6",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "hour pillar 庚申 (Geng-Shen, Monkey); stem Ten God = Zheng Yin (Direct Resource); hidden: 庚 Zheng Yin (w=0.6), 壬 Jie Cai (w=0.2), 戊 Zheng Guan (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+      "mapping_rule": "BZ-PILLAR"
+    },
+    {
+      "domain": "D2",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "medium",
+      "basis": "branch harm between the month and hour pillars: Hai / Shen. Structural friction on that pillar's life area.",
+      "mapping_rule": "BZ-STRUCT"
+    },
+    {
+      "domain": "D6",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "challenging",
+      "confidence": "medium",
+      "basis": "branch harm between the month and hour pillars: Hai / Shen. Structural friction on that pillar's life area.",
+      "mapping_rule": "BZ-STRUCT"
+    },
+    {
+      "domain": "D1",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "half three-harmony Chen/Shen -> Water. Transformation NOT asserted.",
+      "mapping_rule": "BZ-STRUCT"
+    },
+    {
+      "domain": "D1",
+      "system": "bazi",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "half three-harmony Wei/Hai -> Wood. Transformation NOT asserted.",
+      "mapping_rule": "BZ-STRUCT"
+    },
+    {
+      "domain": "D5",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "neutral",
+      "confidence": "medium",
+      "basis": "palace 兄弟 (戊寅) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['文昌', '天马'].",
+      "mapping_rule": "ZW-EMPTY"
+    },
+    {
+      "domain": "D1",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "廉贞 (judge) in palace 命宫 (己卯), brightness 平. Star class: discipline-or-indulgence axis.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D1",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "破军 (rebel) in palace 命宫 (己卯), brightness 陷. Star class: breaking and rebuilding.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D5",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "neutral",
+      "confidence": "medium",
+      "basis": "palace 父母 (庚辰) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: none.",
+      "mapping_rule": "ZW-EMPTY"
+    },
+    {
+      "domain": "D9",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "天府 (empress) in palace 福德 (辛巳), brightness 得. Star class: treasury / stewardship.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D5",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "challenging",
+      "confidence": "medium",
+      "basis": "天同 (fortunate) in palace 田宅 (壬午), brightness 陷, natal 四化 忌. Star class: ease / enjoyment.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D5",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "太阴 (moon) in palace 田宅 (壬午), brightness 不, natal 四化 科. Star class: wealth-store / inwardness.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D2",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "武曲 (general) in palace 官禄 (癸未), brightness 庙, natal 四化 权. Star class: metal / execution / finance. [BODY PALACE]",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D2",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "贪狼 (wolf) in palace 官禄 (癸未), brightness 庙. Star class: desire / talent / appetite. [BODY PALACE]",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D2",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "太阳 (sun) in palace 仆役 (甲申), brightness 得, natal 四化 禄. Star class: radiance / public giving.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D2",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "巨门 (advocator) in palace 仆役 (甲申), brightness 庙. Star class: the mouth / dispute / scrutiny.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D1",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "天相 (minister) in palace 迁移 (乙酉), brightness 陷. Star class: the seal / assistance.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D7",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "天机 (advisor) in palace 疾厄 (丙戌), brightness 利. Star class: strategist / motion.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D7",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "天梁 (sage) in palace 疾厄 (丙戌), brightness 庙. Star class: elder / shelter / oversight.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D3",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "high",
+      "polarity": "supportive",
+      "confidence": "medium",
+      "basis": "紫微 (emperor) in palace 财帛 (丁亥), brightness 旺. Star class: emperor / authority.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D3",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "medium",
+      "polarity": "mixed",
+      "confidence": "medium",
+      "basis": "七杀 (marshal) in palace 财帛 (丁亥), brightness 平. Star class: severance / campaign.",
+      "mapping_rule": "ZW-MAJOR"
+    },
+    {
+      "domain": "D6",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "neutral",
+      "confidence": "medium",
+      "basis": "palace 子女 (戊子) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['文曲'].",
+      "mapping_rule": "ZW-EMPTY"
+    },
+    {
+      "domain": "D4",
+      "system": "ziwei",
+      "cluster": "sinic",
+      "prominence": "low",
+      "polarity": "neutral",
+      "confidence": "medium",
+      "basis": "palace 夫妻 (己丑) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['左辅', '右弼', '天魁'].",
+      "mapping_rule": "ZW-EMPTY"
+    }
+  ],
+  "domain_grades": {
+    "D1": {
+      "label": "Self / identity / body / disposition",
+      "grade": "WEAK",
+      "grade_reason": "only jyotisha is materially prominent here. The silence of the other two clusters is NOT agreement.",
+      "clusters_materially_prominent": [
+        "jyotisha"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 0,
+          "n_material": 5,
+          "n_total": 5,
+          "direction": "supportive",
+          "counts": {
+            "supportive": 3,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 1
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 2,
+          "n_total": 3,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 2,
+          "n_total": 6,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 2,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 14,
+      "prominence_high": 0,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D1",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 1 is Mars, placed in Kanya 16°47'42.4\", bhava 6, dignity=neutral - and it falls in the 6th (dusthana), which classical rule treats as weakening what it rules",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D1",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Sunapha: A planet other than the Sun/nodes occupies the 2nd sign from the Moon. SATISFIED BY: 2nd from Moon: ['Mercury'] [planet in the 2nd from the Moon]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D1",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Raja yoga (Saturn+Jupiter): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Saturn and Jupiter both in Vrishabha (house 2). Full house-lordships: Saturn owns [10, 11], Jupiter owns [9, 12] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D1",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Raja yoga (Moon+Mars): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Moon and Mars both in Kanya (house 6). Full house-lordships: Moon owns [4], Mars owns [1, 8] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D1",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "neutral",
+          "confidence": "high",
+          "basis": "Lagna Mesha 20°20'48.3\", nakshatra Bharani pada 3 (lord Venus); Moon in Hasta (lord Moon). Disposition marker only - carries no outcome claim.",
+          "mapping_rule": "JY-NAK"
+        },
+        {
+          "domain": "D1",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "whole-sign house 1 (Taurus) occupied by Saturn: Saturn in Taurus 27°19'57.6\" [own face, of the sect in favour, retrograde]",
+          "mapping_rule": "W-OCC"
+        },
+        {
+          "domain": "D1",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "ruler of house 1 is Venus in Capricorn 10°00'51.4\", house 9, triplicity (in sect), contrary to sect",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D1",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "Sun opposition Saturn, orb 2.11 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D1",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "Ten-God category 'self' (peers, self-assertion, autonomy) carries 1.10 of 7.00 weighted units (16%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); Day Master already computes as STRONG, so more support is treated as excess, not as benefit. SCHOOL-DEPENDENT rule set.",
+          "mapping_rule": "BZ-TG"
+        },
+        {
+          "domain": "D1",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "half three-harmony Chen/Shen -> Water. Transformation NOT asserted.",
+          "mapping_rule": "BZ-STRUCT"
+        },
+        {
+          "domain": "D1",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "half three-harmony Wei/Hai -> Wood. Transformation NOT asserted.",
+          "mapping_rule": "BZ-STRUCT"
+        },
+        {
+          "domain": "D1",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "廉贞 (judge) in palace 命宫 (己卯), brightness 平. Star class: discipline-or-indulgence axis.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D1",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "破军 (rebel) in palace 命宫 (己卯), brightness 陷. Star class: breaking and rebuilding.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D1",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "天相 (minister) in palace 迁移 (乙酉), brightness 陷. Star class: the seal / assistance.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    },
+    "D2": {
+      "label": "Career / status / public role",
+      "grade": "MODERATE",
+      "grade_reason": "2 primary clusters materially prominent, with a shared direction (supportive)",
+      "clusters_materially_prominent": [
+        "jyotisha",
+        "sinic"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 0,
+          "n_material": 4,
+          "n_total": 4,
+          "direction": "supportive",
+          "counts": {
+            "supportive": 2,
+            "challenging": 0,
+            "mixed": 2,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 0,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": true,
+          "n_high_prominence": 3,
+          "n_material": 7,
+          "n_total": 7,
+          "direction": "supportive",
+          "counts": {
+            "supportive": 3,
+            "challenging": 1,
+            "mixed": 3,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 12,
+      "prominence_high": 3,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D2",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 10 is Saturn, placed in Vrishabha 3°28'05.0\", bhava 2, dignity=neutral, retrograde",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D2",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "low",
+          "basis": "D10 Dashamsa lagna Tula; 10th from D10 lagna occupied by ['Ketu']. NOTE: the D10 lagna sits only 0.65 deg (~2.4 minutes of birth time) from the next division and flips to ['Tula', 'Vrischika'] at +/-5 min - the single most fragile datum in this chart.",
+          "mapping_rule": "JY-D10"
+        },
+        {
+          "domain": "D2",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Raja yoga (Saturn+Jupiter): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Saturn and Jupiter both in Vrishabha (house 2). Full house-lordships: Saturn owns [10, 11], Jupiter owns [9, 12] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D2",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Raja yoga (Moon+Mars): A lord of a kendra (1/4/7/10) and a lord of a trikona (1/5/9) occupy the same sign. SATISFIED BY: Moon and Mars both in Kanya (house 6). Full house-lordships: Moon owns [4], Mars owns [1, 8] - dusthana co-lordship, where present, is a classical qualifier and is NOT netted out here. [kendra lord + trikona lord co-present]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D2",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "ruler of house 10 is Saturn in Taurus 27°19'57.6\", house 1, own face, of the sect in favour, retrograde",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D2",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "Ten-God category 'officer' (structure, office, being answerable, status) carries 1.40 of 7.00 weighted units (20%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+          "mapping_rule": "BZ-TG"
+        },
+        {
+          "domain": "D2",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "month pillar 丁亥 (Ding-Hai, Pig); stem Ten God = Pian Cai (Indirect Wealth); hidden: 壬 Jie Cai (w=0.7), 甲 Shang Guan (w=0.3). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+          "mapping_rule": "BZ-PILLAR"
+        },
+        {
+          "domain": "D2",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "medium",
+          "basis": "branch harm between the month and hour pillars: Hai / Shen. Structural friction on that pillar's life area.",
+          "mapping_rule": "BZ-STRUCT"
+        },
+        {
+          "domain": "D2",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "武曲 (general) in palace 官禄 (癸未), brightness 庙, natal 四化 权. Star class: metal / execution / finance. [BODY PALACE]",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D2",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "贪狼 (wolf) in palace 官禄 (癸未), brightness 庙. Star class: desire / talent / appetite. [BODY PALACE]",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D2",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "太阳 (sun) in palace 仆役 (甲申), brightness 得, natal 四化 禄. Star class: radiance / public giving.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D2",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "巨门 (advocator) in palace 仆役 (甲申), brightness 庙. Star class: the mouth / dispute / scrutiny.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    },
+    "D3": {
+      "label": "Wealth / income / gains",
+      "grade": "DIVERGENT",
+      "grade_reason": "at least two materially-prominent clusters point in OPPOSITE directions: sinic -> supportive; western -> challenging",
+      "clusters_materially_prominent": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 5,
+          "n_total": 5,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 4,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": true,
+          "n_high_prominence": 0,
+          "n_material": 4,
+          "n_total": 5,
+          "direction": "challenging",
+          "counts": {
+            "supportive": 1,
+            "challenging": 2,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 3,
+          "n_total": 3,
+          "direction": "supportive",
+          "counts": {
+            "supportive": 2,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 13,
+      "prominence_high": 2,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D3",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "bhava 2 (Vrishabha) occupied by Jupiter, Saturn: Jupiter in Vrishabha 13°11'13.4\" (neutral, retrograde); Saturn in Vrishabha 3°28'05.0\" (neutral, retrograde)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D3",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 2 is Venus, placed in Dhanu 16°08'58.9\", bhava 9, dignity=neutral",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D3",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 11 is Saturn, placed in Vrishabha 3°28'05.0\", bhava 2, dignity=neutral, retrograde",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D3",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "Chandra-Mangala: Moon and Mars occupy the same sign (strict conjunction form only). SATISFIED BY: Moon Kanya / Mars Kanya [classically linked to earning drive; classical sources ALSO warn of abrasiveness, so polarity is mixed, not positive]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D3",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Sunapha: A planet other than the Sun/nodes occupies the 2nd sign from the Moon. SATISFIED BY: 2nd from Moon: ['Mercury'] [planet in the 2nd from the Moon]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D3",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "whole-sign house 2 (Gemini) occupied by Jupiter: Jupiter in Gemini 7°03'06.0\" [detriment, of the sect in favour, retrograde]",
+          "mapping_rule": "W-OCC"
+        },
+        {
+          "domain": "D3",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "ruler of house 2 is Mercury in Scorpio 11°33'24.6\", house 7, own bound, of the sect in favour",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D3",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "ruler of house 11 is Jupiter in Gemini 7°03'06.0\", house 2, detriment, of the sect in favour, retrograde",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D3",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "Lot of Fortune at Pisces 20°08'41.9\", whole-sign house 11; its ruler Jupiter is in house 2 (detriment). Formula: day: Asc + Moon - Sun | sect applied: day",
+          "mapping_rule": "W-LOT"
+        },
+        {
+          "domain": "D3",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Moon trine Jupiter, orb 1.68 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D3",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "Ten-God category 'wealth' (income, resources handled, material grip) carries 1.20 of 7.00 weighted units (17%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+          "mapping_rule": "BZ-TG"
+        },
+        {
+          "domain": "D3",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "紫微 (emperor) in palace 财帛 (丁亥), brightness 旺. Star class: emperor / authority.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D3",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "七杀 (marshal) in palace 财帛 (丁亥), brightness 平. Star class: severance / campaign.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    },
+    "D4": {
+      "label": "Partnership / marriage / one-to-one bonds",
+      "grade": "MODERATE",
+      "grade_reason": "prominence converges across 2 clusters, but NO cluster pair asserts a shared direction. This is agreement that the area MATTERS, not agreement about how it goes. It is deliberately NOT graded STRONG.",
+      "clusters_materially_prominent": [
+        "jyotisha",
+        "western"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 0,
+          "n_material": 3,
+          "n_total": 3,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 3,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 2,
+          "n_total": 4,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 1,
+            "mixed": 0,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 2,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 9,
+      "prominence_high": 1,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D4",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "bhava 7 (Tula) occupied by Mercury: Mercury in Tula 17°41'32.0\" (neutral)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D4",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 7 is Venus, placed in Dhanu 16°08'58.9\", bhava 9, dignity=neutral",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D4",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "low",
+          "basis": "D9 Navamsa lagna Tula; 7th from D9 lagna occupied by ['Moon', 'Jupiter', 'Rahu']; Venus (karaka) in D9 Simha (house 11 from D9 lagna). D9 lagna flips to ['Kanya', 'Tula'] at +/-5 min.",
+          "mapping_rule": "JY-D9"
+        },
+        {
+          "domain": "D4",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "high",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "whole-sign house 7 (Scorpio) occupied by Sun, Mercury: Sun in Scorpio 29°26'38.4\" [peregrine (no major dignity in its own place), of the sect in favour]; Mercury in Scorpio 11°33'24.6\" [own bound, of the sect in favour]",
+          "mapping_rule": "W-OCC"
+        },
+        {
+          "domain": "D4",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "ruler of house 7 is Mars in Libra 10°39'34.9\", house 6, detriment, contrary to sect - and it is cadent/averse in the 6th",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D4",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Mercury sextile Venus, orb 1.54 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D4",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "Sun opposition Saturn, orb 2.11 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D4",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "day pillar 癸未 (Gui-Wei, Goat); stem Ten God = Day Master (self); hidden: 己 Qi Sha (w=0.6), 丁 Pian Cai (w=0.2), 乙 Shi Shen (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+          "mapping_rule": "BZ-PILLAR"
+        },
+        {
+          "domain": "D4",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "neutral",
+          "confidence": "medium",
+          "basis": "palace 夫妻 (己丑) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['左辅', '右弼', '天魁'].",
+          "mapping_rule": "ZW-EMPTY"
+        }
+      ]
+    },
+    "D5": {
+      "label": "Family / roots / home / property",
+      "grade": "INSUFFICIENT",
+      "grade_reason": "no cluster reaches material prominence (no high-prominence projection and fewer than three medium ones anywhere).",
+      "clusters_materially_prominent": [],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 0,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 5,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 7,
+      "prominence_high": 0,
+      "sufficient_evidence": false,
+      "projections": [
+        {
+          "domain": "D5",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 4 is Moon, placed in Kanya 11°30'29.2\", bhava 6, dignity=neutral - and it falls in the 6th (dusthana), which classical rule treats as weakening what it rules",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D5",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "ruler of house 4 is Sun in Scorpio 29°26'38.4\", house 7, peregrine (no major dignity in its own place), of the sect in favour",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D5",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "year pillar 庚辰 (Geng-Chen, Dragon); stem Ten God = Zheng Yin (Direct Resource); hidden: 戊 Zheng Guan (w=0.6), 乙 Shi Shen (w=0.2), 癸 Bi Jian (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+          "mapping_rule": "BZ-PILLAR"
+        },
+        {
+          "domain": "D5",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "neutral",
+          "confidence": "medium",
+          "basis": "palace 兄弟 (戊寅) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['文昌', '天马'].",
+          "mapping_rule": "ZW-EMPTY"
+        },
+        {
+          "domain": "D5",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "neutral",
+          "confidence": "medium",
+          "basis": "palace 父母 (庚辰) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: none.",
+          "mapping_rule": "ZW-EMPTY"
+        },
+        {
+          "domain": "D5",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "challenging",
+          "confidence": "medium",
+          "basis": "天同 (fortunate) in palace 田宅 (壬午), brightness 陷, natal 四化 忌. Star class: ease / enjoyment.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D5",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "太阴 (moon) in palace 田宅 (壬午), brightness 不, natal 四化 科. Star class: wealth-store / inwardness.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    },
+    "D6": {
+      "label": "Children / creation / output",
+      "grade": "INSUFFICIENT",
+      "grade_reason": "no cluster reaches material prominence (no high-prominence projection and fewer than three medium ones anywhere).",
+      "clusters_materially_prominent": [],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 0,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 2,
+          "n_total": 4,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 1,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 6,
+      "prominence_high": 0,
+      "sufficient_evidence": false,
+      "projections": [
+        {
+          "domain": "D6",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 5 is Sun, placed in Vrischika 5°34'45.8\", bhava 8, dignity=neutral - and it falls in the 8th (dusthana), which classical rule treats as weakening what it rules",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D6",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "ruler of house 5 is Mercury in Scorpio 11°33'24.6\", house 7, own bound, of the sect in favour",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D6",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "Ten-God category 'output' (what is produced and expressed) carries 0.70 of 7.00 weighted units (10%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); a strong Day Master can carry output/wealth/officer load. SCHOOL-DEPENDENT rule set.",
+          "mapping_rule": "BZ-TG"
+        },
+        {
+          "domain": "D6",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "hour pillar 庚申 (Geng-Shen, Monkey); stem Ten God = Zheng Yin (Direct Resource); hidden: 庚 Zheng Yin (w=0.6), 壬 Jie Cai (w=0.2), 戊 Zheng Guan (w=0.2). Classical palace reading: year = ancestry/early environment, month = parents and career gate, day branch = the spouse palace, hour = children and late life.",
+          "mapping_rule": "BZ-PILLAR"
+        },
+        {
+          "domain": "D6",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "medium",
+          "basis": "branch harm between the month and hour pillars: Hai / Shen. Structural friction on that pillar's life area.",
+          "mapping_rule": "BZ-STRUCT"
+        },
+        {
+          "domain": "D6",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "neutral",
+          "confidence": "medium",
+          "basis": "palace 子女 (戊子) has no major star. Per the registry this is NOT read as negative: the palace borrows from its opposite. Minor stars present: ['文曲'].",
+          "mapping_rule": "ZW-EMPTY"
+        }
+      ]
+    },
+    "D7": {
+      "label": "Health / routine / daily work / adversity",
+      "grade": "MODERATE",
+      "grade_reason": "prominence converges across 3 clusters, but NO cluster pair asserts a shared direction. This is agreement that the area MATTERS, not agreement about how it goes. It is deliberately NOT graded STRONG.",
+      "clusters_materially_prominent": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 5,
+          "n_total": 5,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 1,
+            "mixed": 4,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 3,
+          "n_total": 5,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 1,
+            "mixed": 2,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 2,
+          "n_total": 2,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 12,
+      "prominence_high": 3,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D7",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "bhava 6 (Kanya) occupied by Moon, Mars: Moon in Kanya 11°30'29.2\" (neutral); Mars in Kanya 16°47'42.4\" (neutral)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D7",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "bhava 8 (Vrischika) occupied by Sun: Sun in Vrischika 5°34'45.8\" (neutral)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D7",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 6 is Mercury, placed in Tula 17°41'32.0\", bhava 7, dignity=neutral",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D7",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 8 is Mars, placed in Kanya 16°47'42.4\", bhava 6, dignity=neutral",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D7",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "Viparita Raja yoga - Sarala: The lord of the 8th house is itself placed in the 6th, 8th or 12th house. SATISFIED BY: 8th lord Mars in house 6 (Kanya) [gain arriving THROUGH difficulty, not instead of it]",
+          "mapping_rule": "JY-YOGA"
+        },
+        {
+          "domain": "D7",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "whole-sign house 6 (Libra) occupied by Moon, Mars: Moon in Libra 5°22'21.8\" [own face, contrary to sect]; Mars in Libra 10°39'34.9\" [detriment, contrary to sect]",
+          "mapping_rule": "W-OCC"
+        },
+        {
+          "domain": "D7",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "ruler of house 6 is Venus in Capricorn 10°00'51.4\", house 9, triplicity (in sect), contrary to sect",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D7",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "ruler of house 8 is Jupiter in Gemini 7°03'06.0\", house 2, detriment, of the sect in favour, retrograde",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D7",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "Venus square Mars, orb 0.65 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D7",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Moon trine Jupiter, orb 1.68 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D7",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "天机 (advisor) in palace 疾厄 (丙戌), brightness 利. Star class: strategist / motion.",
+          "mapping_rule": "ZW-MAJOR"
+        },
+        {
+          "domain": "D7",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "天梁 (sage) in palace 疾厄 (丙戌), brightness 庙. Star class: elder / shelter / oversight.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    },
+    "D8": {
+      "label": "Mind / education / craft / communication",
+      "grade": "WEAK",
+      "grade_reason": "only sinic is materially prominent here. The silence of the other two clusters is NOT agreement.",
+      "clusters_materially_prominent": [
+        "sinic"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 2,
+          "n_total": 2,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 2,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 2,
+          "n_total": 2,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 2,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 1,
+          "n_total": 1,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 5,
+      "prominence_high": 1,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D8",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "bhava 3 (Mithuna) occupied by Rahu: Rahu in Mithuna 22°48'36.5\" (school_dependent, retrograde)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D8",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 3 is Mercury, placed in Tula 17°41'32.0\", bhava 7, dignity=neutral",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D8",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "ruler of house 3 is Moon in Libra 5°22'21.8\", house 6, own face, contrary to sect - and it is cadent/averse in the 6th",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D8",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "Lot of Spirit at Cancer 8°17'15.1\", whole-sign house 3; its ruler Moon is in house 6 (own face). Formula: day: Asc + Sun - Moon | sect applied: day",
+          "mapping_rule": "W-LOT"
+        },
+        {
+          "domain": "D8",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "Ten-God category 'resource' (learning, mentors, absorption, credentials) carries 2.60 of 7.00 weighted units (37%) across the four pillars and their hidden stems. Day Master 癸 Gui (yin Water), verdict 'strong' (score 2.40); Day Master already computes as STRONG, so more support is treated as excess, not as benefit. SCHOOL-DEPENDENT rule set.",
+          "mapping_rule": "BZ-TG"
+        }
+      ]
+    },
+    "D9": {
+      "label": "Fortune / worldview / spirituality / withdrawal",
+      "grade": "MODERATE",
+      "grade_reason": "prominence converges across 2 clusters, but NO cluster pair asserts a shared direction. This is agreement that the area MATTERS, not agreement about how it goes. It is deliberately NOT graded STRONG.",
+      "clusters_materially_prominent": [
+        "jyotisha",
+        "western"
+      ],
+      "clusters_with_any_projection": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "cluster_view": {
+        "jyotisha": {
+          "materially_prominent": true,
+          "n_high_prominence": 1,
+          "n_material": 3,
+          "n_total": 3,
+          "direction": null,
+          "counts": {
+            "supportive": 0,
+            "challenging": 0,
+            "mixed": 3,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "western": {
+          "materially_prominent": true,
+          "n_high_prominence": 0,
+          "n_material": 3,
+          "n_total": 5,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 1,
+            "mixed": 1,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        },
+        "sinic": {
+          "materially_prominent": false,
+          "n_high_prominence": 0,
+          "n_material": 1,
+          "n_total": 2,
+          "direction": null,
+          "counts": {
+            "supportive": 1,
+            "challenging": 0,
+            "mixed": 0,
+            "neutral": 0
+          },
+          "direction_rule": "a cluster asserts a direction only with >=2 concurring material projections and a 2:1 margin over the opposite polarity; otherwise it is recorded as prominent-but-undirected"
+        }
+      },
+      "n_projections": 10,
+      "prominence_high": 1,
+      "sufficient_evidence": true,
+      "projections": [
+        {
+          "domain": "D9",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "high",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "bhava 9 (Dhanu) occupied by Venus, Ketu: Venus in Dhanu 16°08'58.9\" (neutral); Ketu in Dhanu 22°48'36.5\" (school_dependent, retrograde)",
+          "mapping_rule": "JY-OCC"
+        },
+        {
+          "domain": "D9",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 9 is Jupiter, placed in Vrishabha 13°11'13.4\", bhava 2, dignity=neutral, retrograde",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D9",
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "lord of bhava 12 is Jupiter, placed in Vrishabha 13°11'13.4\", bhava 2, dignity=neutral, retrograde",
+          "mapping_rule": "JY-LORD"
+        },
+        {
+          "domain": "D9",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "mixed",
+          "confidence": "high",
+          "basis": "whole-sign house 9 (Capricorn) occupied by Venus: Venus in Capricorn 10°00'51.4\" [triplicity (in sect), contrary to sect]",
+          "mapping_rule": "W-OCC"
+        },
+        {
+          "domain": "D9",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "ruler of house 9 is Saturn in Taurus 27°19'57.6\", house 1, own face, of the sect in favour, retrograde",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D9",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "medium",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "ruler of house 12 is Mars in Libra 10°39'34.9\", house 6, detriment, contrary to sect",
+          "mapping_rule": "W-LORD"
+        },
+        {
+          "domain": "D9",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "challenging",
+          "confidence": "high",
+          "basis": "Venus square Mars, orb 0.65 deg, applying, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D9",
+          "system": "western",
+          "cluster": "western",
+          "prominence": "low",
+          "polarity": "supportive",
+          "confidence": "high",
+          "basis": "Mercury sextile Venus, orb 1.54 deg, separating, also a whole-sign configuration. Polarity modifier only.",
+          "mapping_rule": "W-ASP"
+        },
+        {
+          "domain": "D9",
+          "system": "bazi",
+          "cluster": "sinic",
+          "prominence": "low",
+          "polarity": "mixed",
+          "confidence": "medium",
+          "basis": "secondary routing of Ten-God category 'resource' (2.60 units) declared in the registry.",
+          "mapping_rule": "BZ-TG"
+        },
+        {
+          "domain": "D9",
+          "system": "ziwei",
+          "cluster": "sinic",
+          "prominence": "medium",
+          "polarity": "supportive",
+          "confidence": "medium",
+          "basis": "天府 (empress) in palace 福德 (辛巳), brightness 得. Star class: treasury / stewardship.",
+          "mapping_rule": "ZW-MAJOR"
+        }
+      ]
+    }
+  },
+  "divergence": {
+    "divergent_domains": [
+      "D3"
+    ],
+    "over_all_nine_domains": "1/9 = 11%",
+    "over_domains_with_sufficient_evidence": "1/7 = 14%",
+    "domains_with_sufficient_evidence": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D7",
+      "D8",
+      "D9"
+    ],
+    "domains_without_sufficient_evidence": [
+      "D5",
+      "D6"
+    ]
+  },
+  "temperament": {
+    "axes": {
+      "T1": "Leadership / visibility",
+      "T2": "Drive / initiative",
+      "T3": "Nurturing / service",
+      "T4": "Intellect / craft",
+      "T5": "Adaptability",
+      "T6": "Discipline / structure"
+    },
+    "evidence": {
+      "T1": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "muted-to-mixed",
+          "basis": "Sun in bhava 8 (Vrischika), dignity neutral; lord of bhava 5. Not in a kendra."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "mixed",
+          "basis": "Sun in house 7 (Scorpio 29°26'38.4\"), peregrine (no major dignity in its own place), of the sect in favour in a day chart; opposed by Saturn (orb 2.11 deg, separating)."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "structural rather than frontal",
+          "basis": "officer category (官杀) 1.40 units; Day Master 癸 Gui is yin Water."
+        },
+        {
+          "system": "ziwei",
+          "cluster": "sinic",
+          "reading": "mixed",
+          "basis": "命宫 in 己卯 with 廉贞平, 破军陷 - a 廉贞/破军 Ming, both at low brightness (平/陷)."
+        }
+      ],
+      "T2": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "high",
+          "basis": "Mars (Lagna lord AND 8th lord) in bhava 6 conjunct the Moon in Kanya; Chandra-Mangala present."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "mixed-to-strained",
+          "basis": "Mars in Libra - detriment - house 6, contrary to sect in a day chart, and square Venus (orb 0.65 deg, applying)."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "medium",
+          "basis": "self category (比劫) 1.10 units; strength verdict 'strong' with the Day Master in season (same element (wang / in season))."
+        },
+        {
+          "system": "ziwei",
+          "cluster": "sinic",
+          "reading": "high",
+          "basis": "body palace is 官禄 with 武曲庙化权 and 贪狼庙."
+        }
+      ],
+      "T3": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "high",
+          "basis": "Moon in bhava 6 (Kanya, Hasta) - the service/daily-work bhava; Moon is 4th lord."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "medium",
+          "basis": "Moon in house 6 (Libra), own face, contrary to sect by day; trine Jupiter (orb 1.68 deg, applying) and trine the MC (orb 0.23 deg)."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "low-to-medium",
+          "basis": "output category (食伤) 0.70 units - the smallest category in the chart."
+        }
+      ],
+      "T4": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "high",
+          "basis": "Mercury in bhava 7 (Tula, Swati), not combust (Sun separation 17.89 deg > 14.0 deg orb); Mercury is 3rd and 6th lord."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "high",
+          "basis": "Mercury in Scorpio 11°33'24.6\", own bound, oriental (matutine) so of the sect in favour by day; sextile Venus (orb 1.54 deg); opposite the Ascendant (orb 2.66 deg, applying)."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "high",
+          "basis": "resource category (印) 2.60 units - the single largest category, driven by two 庚 Geng stems (year and hour)."
+        },
+        {
+          "system": "ziwei",
+          "cluster": "sinic",
+          "reading": "medium",
+          "basis": "命主 文曲 / 身主 文昌 (both literary stars); 文昌 and 文曲 are placed in 兄弟 and 子女 respectively, not in 命宫."
+        }
+      ],
+      "T5": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "mixed",
+          "basis": "Moon and Mercury both in dual/common signs (Kanya, Tula is cardinal) - Moon and Mars in Kanya, a dual sign; Lagna Mesha is cardinal."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "medium",
+          "basis": "Ascendant Taurus (fixed) with Saturn in the 1st; Mercury opposite the Ascendant. Fixity plus a mercurial counterweight."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "high",
+          "basis": "Day Master is yin Water (癸) - the most adaptive of the ten stems by classical description; month branch 亥 Hai is also Water."
+        },
+        {
+          "system": "ziwei",
+          "cluster": "sinic",
+          "reading": "high",
+          "basis": "破军 in 命宫 - the breaking-and-rebuilding star; 贪狼 in the body palace."
+        }
+      ],
+      "T6": [
+        {
+          "system": "jyotisha",
+          "cluster": "jyotisha",
+          "reading": "high",
+          "basis": "Saturn in bhava 2 (Vrishabha), retrograde, with Jupiter; Saturn is 10th and 11th lord."
+        },
+        {
+          "system": "western",
+          "cluster": "western",
+          "reading": "high",
+          "basis": "Saturn in house 1 (Taurus 27°19'57.6\"), own face, retrograde, of the sect in favour in a day chart, opposite the Sun."
+        },
+        {
+          "system": "bazi",
+          "cluster": "sinic",
+          "reading": "medium",
+          "basis": "officer/structure category 1.40 units, mostly hidden 戊 in 辰 and 申 rather than exposed on a stem."
+        },
+        {
+          "system": "ziwei",
+          "cluster": "sinic",
+          "reading": "high",
+          "basis": "武曲 (execution/metal) at 庙 with 化权 in the career palace."
+        }
+      ]
+    },
+    "attributed_overlay": [
+      {
+        "system": "tibetan",
+        "status": "ATTRIBUTED SYMBOLISM - NOT COMPUTED TEMPERAMENT",
+        "content": "Tibetan sexagenary year: Iron Male Dragon (17th Rabjung, year 14).",
+        "weight": "may corroborate or dissent only; can never upgrade a domain grade. Note this is the SAME 60-year cycle as the BaZi year pillar 庚辰, so it is not new evidence."
+      },
+      {
+        "system": "maya",
+        "status": "CALENDAR CONVERSION ONLY - NO MEANING ASSERTED",
+        "content": "Long Count 12.19.7.13.7, Calendar Round 11 Manik' 10 Keh.",
+        "weight": "zero. No day-sign personality reading is offered, because no verifiable source for one was available."
+      }
+    ]
+  },
+  "chronology_lanes": [
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari mahadasha",
+      "label": "Rahu MD",
+      "start": "2016-10-04T19:27:38.871556+05:30",
+      "end": "2034-10-05T07:27:38.871556+05:30",
+      "domains": [
+        "D7",
+        "D8"
+      ],
+      "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Mercury AD",
+      "start": "2024-09-16T13:09:38.871556+05:30",
+      "end": "2027-04-05T22:27:38.871556+05:30",
+      "domains": [
+        "D4",
+        "D7",
+        "D8"
+      ],
+      "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Ketu AD",
+      "start": "2027-04-05T22:27:38.871556+05:30",
+      "end": "2028-04-23T10:45:38.871556+05:30",
+      "domains": [
+        "D7",
+        "D8",
+        "D9"
+      ],
+      "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Venus AD",
+      "start": "2028-04-23T10:45:38.871556+05:30",
+      "end": "2031-04-24T04:45:38.871556+05:30",
+      "domains": [
+        "D3",
+        "D4",
+        "D7",
+        "D8",
+        "D9"
+      ],
+      "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Sun AD",
+      "start": "2031-04-24T04:45:38.871556+05:30",
+      "end": "2032-03-17T22:09:38.871556+05:30",
+      "domains": [
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "basis": "Antardasha of Sun inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Sun occupies bhava 8 (Vrischika, neutral); and owns bhavas [5]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Moon AD",
+      "start": "2032-03-17T22:09:38.871556+05:30",
+      "end": "2033-09-16T19:09:38.871556+05:30",
+      "domains": [
+        "D5",
+        "D7",
+        "D8"
+      ],
+      "basis": "Antardasha of Moon inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Moon occupies bhava 6 (Kanya, neutral); and owns bhavas [4]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Rahu-Mars AD",
+      "start": "2033-09-16T19:09:38.871556+05:30",
+      "end": "2034-10-05T07:27:38.871556+05:30",
+      "domains": [
+        "D1",
+        "D7",
+        "D8"
+      ],
+      "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari mahadasha",
+      "label": "Jupiter MD",
+      "start": "2034-10-05T07:27:38.871556+05:30",
+      "end": "2050-10-05T07:27:38.871556+05:30",
+      "domains": [
+        "D3",
+        "D9"
+      ],
+      "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "jyotisha",
+      "layer": "Vimshottari antardasha",
+      "label": "Jupiter-Jupiter AD",
+      "start": "2034-10-05T07:27:38.871556+05:30",
+      "end": "2036-11-22T12:15:38.871556+05:30",
+      "domains": [
+        "D3",
+        "D9"
+      ],
+      "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]",
+      "rule": "TIMING-JY"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H2 (Gemini), year lord Mercury",
+      "start": "2025-11-21T16:37:00+05:30",
+      "end": "2026-11-21T16:37:00+05:30",
+      "domains": [
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H3 (Cancer), year lord Moon",
+      "start": "2026-11-21T16:37:00+05:30",
+      "end": "2027-11-21T16:37:00+05:30",
+      "domains": [
+        "D7",
+        "D8"
+      ],
+      "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H4 (Leo), year lord Sun",
+      "start": "2027-11-21T16:37:00+05:30",
+      "end": "2028-11-21T16:37:00+05:30",
+      "domains": [
+        "D4",
+        "D5"
+      ],
+      "basis": "age 27 -> whole-sign house 4 (Leo); lord of the year Sun sits natally in house 7 (Scorpio, peregrine (no major dignity in its own place))",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H5 (Virgo), year lord Mercury",
+      "start": "2028-11-21T16:37:00+05:30",
+      "end": "2029-11-21T16:37:00+05:30",
+      "domains": [
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H6 (Libra), year lord Venus",
+      "start": "2029-11-21T16:37:00+05:30",
+      "end": "2030-11-21T16:37:00+05:30",
+      "domains": [
+        "D1",
+        "D7",
+        "D9"
+      ],
+      "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H7 (Scorpio), year lord Mars",
+      "start": "2030-11-21T16:37:00+05:30",
+      "end": "2031-11-21T16:37:00+05:30",
+      "domains": [
+        "D4",
+        "D7",
+        "D9"
+      ],
+      "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H8 (Sagittarius), year lord Jupiter",
+      "start": "2031-11-21T16:37:00+05:30",
+      "end": "2032-11-21T16:37:00+05:30",
+      "domains": [
+        "D3",
+        "D7"
+      ],
+      "basis": "age 31 -> whole-sign house 8 (Sagittarius); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H9 (Capricorn), year lord Saturn",
+      "start": "2032-11-21T16:37:00+05:30",
+      "end": "2033-11-21T16:37:00+05:30",
+      "domains": [
+        "D1",
+        "D2",
+        "D9"
+      ],
+      "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H10 (Aquarius), year lord Saturn",
+      "start": "2033-11-21T16:37:00+05:30",
+      "end": "2034-11-21T16:37:00+05:30",
+      "domains": [
+        "D1",
+        "D2",
+        "D9"
+      ],
+      "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H11 (Pisces), year lord Jupiter",
+      "start": "2034-11-21T16:37:00+05:30",
+      "end": "2035-11-21T16:37:00+05:30",
+      "domains": [
+        "D3",
+        "D7"
+      ],
+      "basis": "age 34 -> whole-sign house 11 (Pisces); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "western",
+      "layer": "annual profection",
+      "label": "profection H12 (Aries), year lord Mars",
+      "start": "2035-11-21T16:37:00+05:30",
+      "end": "2036-11-21T16:37:00+05:30",
+      "domains": [
+        "D4",
+        "D7",
+        "D9"
+      ],
+      "basis": "age 35 -> whole-sign house 12 (Aries); lord of the year Mars sits natally in house 6 (Libra, detriment)",
+      "rule": "TIMING-W"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi Da Yun",
+      "label": "己丑 luck pillar",
+      "start": "2016-01-04T10:49:39.750396+05:30",
+      "end": "2026-01-03T21:01:39.750396+05:30",
+      "domains": [
+        "D2"
+      ],
+      "basis": "Da Yun 己丑 (Ji-Chou), ages 15.1-25.1; stem Ten God Qi Sha (Seven Killings) -> D2; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi Da Yun",
+      "label": "庚寅 luck pillar",
+      "start": "2026-01-03T21:01:39.750396+05:30",
+      "end": "2036-01-04T07:13:39.750396+05:30",
+      "domains": [
+        "D6",
+        "D8"
+      ],
+      "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "丙午 year (2026)",
+      "start": "2026-02-04T01:32:08.222000+05:30",
+      "end": "2027-02-04T07:16:18.638000+05:30",
+      "domains": [
+        "D3"
+      ],
+      "basis": "annual pillar 丙午 (Bing-Wu); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Ding = Pian Cai (Indirect Wealth) -> D3. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "丁未 year (2027)",
+      "start": "2027-02-04T07:16:18.638000+05:30",
+      "end": "2028-02-04T13:01:14.480000+05:30",
+      "domains": [
+        "D2",
+        "D3"
+      ],
+      "basis": "annual pillar 丁未 (Ding-Wei); stem Ten God Pian Cai (Indirect Wealth) -> D3; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "戊申 year (2028)",
+      "start": "2028-02-04T13:01:14.480000+05:30",
+      "end": "2029-02-03T18:50:46.252000+05:30",
+      "domains": [
+        "D2",
+        "D8"
+      ],
+      "basis": "annual pillar 戊申 (Wu-Shen); stem Ten God Zheng Guan (Direct Officer) -> D2; principal hidden stem Geng = Zheng Yin (Direct Resource) -> D8. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "己酉 year (2029)",
+      "start": "2029-02-03T18:50:46.252000+05:30",
+      "end": "2030-02-04T00:38:28.200000+05:30",
+      "domains": [
+        "D2",
+        "D8"
+      ],
+      "basis": "annual pillar 己酉 (Ji-You); stem Ten God Qi Sha (Seven Killings) -> D2; principal hidden stem Xin = Pian Yin (Indirect Resource) -> D8. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "庚戌 year (2030)",
+      "start": "2030-02-04T00:38:28.200000+05:30",
+      "end": "2031-02-04T06:28:17.805000+05:30",
+      "domains": [
+        "D2",
+        "D8"
+      ],
+      "basis": "annual pillar 庚戌 (Geng-Xu); stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "辛亥 year (2031)",
+      "start": "2031-02-04T06:28:17.805000+05:30",
+      "end": "2032-02-04T12:18:56.616000+05:30",
+      "domains": [
+        "D1",
+        "D8"
+      ],
+      "basis": "annual pillar 辛亥 (Xin-Hai); stem Ten God Pian Yin (Indirect Resource) -> D8; principal hidden stem Ren = Jie Cai (Rob Wealth) -> D1. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "壬子 year (2032)",
+      "start": "2032-02-04T12:18:56.616000+05:30",
+      "end": "2033-02-03T18:11:34.990000+05:30",
+      "domains": [
+        "D1"
+      ],
+      "basis": "annual pillar 壬子 (Ren-Zi); stem Ten God Jie Cai (Rob Wealth) -> D1; principal hidden stem Gui = Bi Jian (Peer) -> D1. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "癸丑 year (2033)",
+      "start": "2033-02-03T18:11:34.990000+05:30",
+      "end": "2034-02-04T00:11:09.248000+05:30",
+      "domains": [
+        "D1",
+        "D2"
+      ],
+      "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "甲寅 year (2034)",
+      "start": "2034-02-04T00:11:09.248000+05:30",
+      "end": "2035-02-04T06:01:33.338000+05:30",
+      "domains": [
+        "D6"
+      ],
+      "basis": "annual pillar 甲寅 (Jia-Yin); stem Ten God Shang Guan (Hurting Officer) -> D6; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "乙卯 year (2035)",
+      "start": "2035-02-04T06:01:33.338000+05:30",
+      "end": "2036-02-04T11:49:54.830000+05:30",
+      "domains": [
+        "D6"
+      ],
+      "basis": "annual pillar 乙卯 (Yi-Mao); stem Ten God Shi Shen (Eating God) -> D6; principal hidden stem Yi = Shi Shen (Eating God) -> D6. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "BaZi annual pillar",
+      "label": "丙辰 year (2036)",
+      "start": "2036-02-04T11:49:54.830000+05:30",
+      "end": "2037-02-03T17:41:36.728000+05:30",
+      "domains": [
+        "D2",
+        "D3"
+      ],
+      "basis": "annual pillar 丙辰 (Bing-Chen); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+      "rule": "TIMING-BZ"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei decadal",
+      "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+      "start": "2024-11-21T16:37:00+05:30",
+      "end": "2034-11-21T16:37:00+05:30",
+      "domains": [
+        "D9"
+      ],
+      "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty.",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2026: annual 命宫 = natal 田宅 palace",
+      "start": "2026-02-04T00:00:00+05:30",
+      "end": "2027-02-04T00:00:00+05:30",
+      "domains": [
+        "D5"
+      ],
+      "basis": "annual 命宫 on the natal 田宅 palace (bingwoo); annual 四化 ['fortunate', 'advisor', 'scholar', 'judge']; major stars in that palace: ['天同陷', '太阴不']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2027: annual 命宫 = natal 官禄 palace",
+      "start": "2027-02-04T00:00:00+05:30",
+      "end": "2028-02-04T00:00:00+05:30",
+      "domains": [
+        "D2"
+      ],
+      "basis": "annual 命宫 on the natal 官禄 palace (dingwei); annual 四化 ['moon', 'fortunate', 'advisor', 'advocator']; major stars in that palace: ['武曲庙', '贪狼庙']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2028: annual 命宫 = natal 仆役 palace",
+      "start": "2028-02-04T00:00:00+05:30",
+      "end": "2029-02-04T00:00:00+05:30",
+      "domains": [
+        "D2"
+      ],
+      "basis": "annual 命宫 on the natal 仆役 palace (wushen); annual 四化 ['wolf', 'moon', 'helper', 'advisor']; major stars in that palace: ['太阳得', '巨门庙']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2029: annual 命宫 = natal 迁移 palace",
+      "start": "2029-02-04T00:00:00+05:30",
+      "end": "2030-02-04T00:00:00+05:30",
+      "domains": [
+        "D1"
+      ],
+      "basis": "annual 命宫 on the natal 迁移 palace (jiyou); annual 四化 ['general', 'wolf', 'sage', 'artist']; major stars in that palace: ['天相陷']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2030: annual 命宫 = natal 疾厄 palace",
+      "start": "2030-02-04T00:00:00+05:30",
+      "end": "2031-02-04T00:00:00+05:30",
+      "domains": [
+        "D7"
+      ],
+      "basis": "annual 命宫 on the natal 疾厄 palace (gengxu); annual 四化 ['sun', 'general', 'moon', 'fortunate']; major stars in that palace: ['天机利', '天梁庙']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2031: annual 命宫 = natal 财帛 palace",
+      "start": "2031-02-04T00:00:00+05:30",
+      "end": "2032-02-04T00:00:00+05:30",
+      "domains": [
+        "D3"
+      ],
+      "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2032: annual 命宫 = natal 子女 palace",
+      "start": "2032-02-04T00:00:00+05:30",
+      "end": "2033-02-04T00:00:00+05:30",
+      "domains": [
+        "D6"
+      ],
+      "basis": "annual 命宫 on the natal 子女 palace (renzi); annual 四化 ['sage', 'emperor', 'officer', 'general']; major stars in that palace: none",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2033: annual 命宫 = natal 夫妻 palace",
+      "start": "2033-02-04T00:00:00+05:30",
+      "end": "2034-02-04T00:00:00+05:30",
+      "domains": [
+        "D4"
+      ],
+      "basis": "annual 命宫 on the natal 夫妻 palace (guichou); annual 四化 ['rebel', 'advocator', 'moon', 'wolf']; major stars in that palace: none",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei decadal",
+      "label": "decadal 命宫 = natal 田宅 palace (壬午)",
+      "start": "2034-11-21T16:37:00+05:30",
+      "end": "2044-11-21T16:37:00+05:30",
+      "domains": [
+        "D5"
+      ],
+      "basis": "decadal 命宫 falls on the natal 田宅 palace (nominal ages 35-44); major stars there: ['天同陷', '太阴不']; decadal 四化 ['sage', 'emperor', 'officer', 'general']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty.",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2034: annual 命宫 = natal 兄弟 palace",
+      "start": "2034-02-04T00:00:00+05:30",
+      "end": "2035-02-04T00:00:00+05:30",
+      "domains": [
+        "D5"
+      ],
+      "basis": "annual 命宫 on the natal 兄弟 palace (jiayin); annual 四化 ['judge', 'rebel', 'general', 'sun']; major stars in that palace: none",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2035: annual 命宫 = natal 命宫 palace",
+      "start": "2035-02-04T00:00:00+05:30",
+      "end": "2036-02-04T00:00:00+05:30",
+      "domains": [
+        "D1"
+      ],
+      "basis": "annual 命宫 on the natal 命宫 palace (yimao); annual 四化 ['advisor', 'sage', 'emperor', 'moon']; major stars in that palace: ['廉贞平', '破军陷']",
+      "rule": "TIMING-ZW"
+    },
+    {
+      "cluster": "sinic",
+      "layer": "Zi Wei annual",
+      "label": "2036: annual 命宫 = natal 父母 palace",
+      "start": "2036-02-04T00:00:00+05:30",
+      "end": "2037-02-04T00:00:00+05:30",
+      "domains": [
+        "D5"
+      ],
+      "basis": "annual 命宫 on the natal 父母 palace (bingchen); annual 四化 ['fortunate', 'advisor', 'scholar', 'judge']; major stars in that palace: none",
+      "rule": "TIMING-ZW"
+    }
+  ],
+  "timing_windows": [
+    {
+      "domain": "D1",
+      "start": "2029-11-21T16:37:00+05:30",
+      "end": "2030-02-04T00:00:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H6 (Libra), year lord Venus",
+            "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei annual",
+            "label": "2029: annual 命宫 = natal 迁移 palace",
+            "basis": "annual 命宫 on the natal 迁移 palace (jiyou); annual 四化 ['general', 'wolf', 'sage', 'artist']; major stars in that palace: ['天相陷']"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D1",
+      "start": "2032-11-21T16:37:00+05:30",
+      "end": "2033-09-16T19:09:38.871556+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H9 (Capricorn), year lord Saturn",
+            "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi annual pillar",
+            "label": "壬子 year (2032)",
+            "basis": "annual pillar 壬子 (Ren-Zi); stem Ten God Jie Cai (Rob Wealth) -> D1; principal hidden stem Gui = Bi Jian (Peer) -> D1. Year boundary is the exact Li Chun instant, not 1 January."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D1",
+      "start": "2033-09-16T19:09:38.871556+05:30",
+      "end": "2034-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mars AD",
+            "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H9 (Capricorn), year lord Saturn",
+            "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi annual pillar",
+            "label": "癸丑 year (2033)",
+            "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D1",
+      "start": "2034-02-04T00:11:09.248000+05:30",
+      "end": "2034-10-05T07:27:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mars AD",
+            "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H10 (Aquarius), year lord Saturn",
+            "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D2",
+      "start": "2033-02-03T18:11:34.990000+05:30",
+      "end": "2034-02-04T00:00:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H9 (Capricorn), year lord Saturn",
+            "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi annual pillar",
+            "label": "癸丑 year (2033)",
+            "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D3",
+      "start": "2026-02-04T01:32:08.222000+05:30",
+      "end": "2026-11-21T16:37:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H2 (Gemini), year lord Mercury",
+            "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi annual pillar",
+            "label": "丙午 year (2026)",
+            "basis": "annual pillar 丙午 (Bing-Wu); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Ding = Pian Cai (Indirect Wealth) -> D3. Year boundary is the exact Li Chun instant, not 1 January."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D3",
+      "start": "2028-11-21T16:37:00+05:30",
+      "end": "2029-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H5 (Virgo), year lord Mercury",
+            "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D3",
+      "start": "2031-02-04T00:00:00+05:30",
+      "end": "2031-04-24T04:45:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei annual",
+            "label": "2031: annual 命宫 = natal 财帛 palace",
+            "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D3",
+      "start": "2031-11-21T16:37:00+05:30",
+      "end": "2032-02-04T00:00:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H8 (Sagittarius), year lord Jupiter",
+            "basis": "age 31 -> whole-sign house 8 (Sagittarius); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei annual",
+            "label": "2031: annual 命宫 = natal 财帛 palace",
+            "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D3",
+      "start": "2034-11-21T16:37:00+05:30",
+      "end": "2035-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Jupiter MD",
+            "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Jupiter-Jupiter AD",
+            "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H11 (Pisces), year lord Jupiter",
+            "basis": "age 34 -> whole-sign house 11 (Pisces); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D4",
+      "start": "2026-01-01T00:00:00+05:30",
+      "end": "2026-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mercury AD",
+            "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H2 (Gemini), year lord Mercury",
+            "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D4",
+      "start": "2028-04-23T10:45:38.871556+05:30",
+      "end": "2029-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H4 (Leo), year lord Sun",
+            "basis": "age 27 -> whole-sign house 4 (Leo); lord of the year Sun sits natally in house 7 (Scorpio, peregrine (no major dignity in its own place))"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D4",
+      "start": "2030-11-21T16:37:00+05:30",
+      "end": "2031-04-24T04:45:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H7 (Scorpio), year lord Mars",
+            "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D6",
+      "start": "2026-01-03T21:01:39.750396+05:30",
+      "end": "2026-11-21T16:37:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H2 (Gemini), year lord Mercury",
+            "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D6",
+      "start": "2028-11-21T16:37:00+05:30",
+      "end": "2029-11-21T16:37:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H5 (Virgo), year lord Mercury",
+            "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D6",
+      "start": "2031-04-24T04:45:38.871556+05:30",
+      "end": "2032-03-17T22:09:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Sun AD",
+            "basis": "Antardasha of Sun inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Sun occupies bhava 8 (Vrischika, neutral); and owns bhavas [5]"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D7",
+      "start": "2026-11-21T16:37:00+05:30",
+      "end": "2027-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mercury AD",
+            "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H3 (Cancer), year lord Moon",
+            "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D7",
+      "start": "2029-11-21T16:37:00+05:30",
+      "end": "2030-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H6 (Libra), year lord Venus",
+            "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D7",
+      "start": "2030-02-04T00:38:28.200000+05:30",
+      "end": "2031-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H6 (Libra), year lord Venus",
+            "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei annual",
+            "label": "2030: annual 命宫 = natal 疾厄 palace",
+            "basis": "annual 命宫 on the natal 疾厄 palace (gengxu); annual 四化 ['sun', 'general', 'moon', 'fortunate']; major stars in that palace: ['天机利', '天梁庙']"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D7",
+      "start": "2031-02-04T00:00:00+05:30",
+      "end": "2032-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H7 (Scorpio), year lord Mars",
+            "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D8",
+      "start": "2026-01-03T21:01:39.750396+05:30",
+      "end": "2026-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mercury AD",
+            "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D8",
+      "start": "2026-11-21T16:37:00+05:30",
+      "end": "2027-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mercury AD",
+            "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H3 (Cancer), year lord Moon",
+            "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D8",
+      "start": "2027-11-21T16:37:00+05:30",
+      "end": "2030-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Ketu AD",
+            "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D8",
+      "start": "2030-02-04T00:38:28.200000+05:30",
+      "end": "2034-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          },
+          {
+            "layer": "BaZi annual pillar",
+            "label": "庚戌 year (2030)",
+            "basis": "annual pillar 庚戌 (Geng-Xu); stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D8",
+      "start": "2034-02-04T00:11:09.248000+05:30",
+      "end": "2034-10-05T07:27:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Rahu MD",
+            "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Mars AD",
+            "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "BaZi Da Yun",
+            "label": "庚寅 luck pillar",
+            "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2027-04-05T22:27:38.871556+05:30",
+      "end": "2029-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Ketu AD",
+            "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2029-11-21T16:37:00+05:30",
+      "end": "2030-02-04T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H6 (Libra), year lord Venus",
+            "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2030-02-04T00:38:28.200000+05:30",
+      "end": "2031-04-24T04:45:38.871556+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Rahu-Venus AD",
+            "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H6 (Libra), year lord Venus",
+            "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2031-04-24T04:45:38.871556+05:30",
+      "end": "2031-11-21T16:37:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H7 (Scorpio), year lord Mars",
+            "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2032-11-21T16:37:00+05:30",
+      "end": "2034-02-04T00:00:00+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H9 (Capricorn), year lord Saturn",
+            "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2034-02-04T00:11:09.248000+05:30",
+      "end": "2034-10-05T07:27:38.871556+05:30",
+      "clusters": [
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H10 (Aquarius), year lord Saturn",
+            "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2034-10-05T07:27:38.871556+05:30",
+      "end": "2034-11-21T16:37:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "sinic",
+        "western"
+      ],
+      "n_clusters": 3,
+      "strength": "STRONG",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Jupiter MD",
+            "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Jupiter-Jupiter AD",
+            "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H10 (Aquarius), year lord Saturn",
+            "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+          }
+        ],
+        "sinic": [
+          {
+            "layer": "Zi Wei decadal",
+            "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+            "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+          }
+        ]
+      }
+    },
+    {
+      "domain": "D9",
+      "start": "2035-11-21T16:37:00+05:30",
+      "end": "2036-01-01T00:00:00+05:30",
+      "clusters": [
+        "jyotisha",
+        "western"
+      ],
+      "n_clusters": 2,
+      "strength": "MODERATE",
+      "activations": {
+        "jyotisha": [
+          {
+            "layer": "Vimshottari mahadasha",
+            "label": "Jupiter MD",
+            "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          },
+          {
+            "layer": "Vimshottari antardasha",
+            "label": "Jupiter-Jupiter AD",
+            "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+          }
+        ],
+        "western": [
+          {
+            "layer": "annual profection",
+            "label": "profection H12 (Aries), year lord Mars",
+            "basis": "age 35 -> whole-sign house 12 (Aries); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+          }
+        ]
+      }
+    }
+  ],
+  "claim_ledger": {
+    "candidate_projections_generated": 88,
+    "projections_admitted_as_material_evidence": 68,
+    "projections_recorded_but_NOT_material_prominence": 20,
+    "jyotisha_yoga_rules_tested": 18,
+    "jyotisha_yoga_rules_satisfied": 5,
+    "jyotisha_yoga_rules_rejected_for_no_basis": 13,
+    "domains_dropped_to_INSUFFICIENT": [
+      "D5",
+      "D6"
+    ],
+    "methods_declared_unavailable_or_not_computed": 14,
+    "unavailable_detail": {
+      "jyotisha: Shadbala": "UNAVAILABLE - no implementation in this environment that could be validated against a second independent source; the six-bala component weights and units vary materially between published implementations. Encoding one unverified table would violate the anti-fabrication rule.",
+      "jyotisha: Ashtakavarga (BAV/SAV)": "UNAVAILABLE - the Parasari benefic-place contribution tables could not be cross-checked against a second offline source in this sandbox. Reproducing them from memory would be fabrication. Omitted rather than guessed.",
+      "jyotisha: Jaimini chara dasha / karakas": "NOT COMPUTED - separate school; would be a separate track, not a vote.",
+      "jyotisha: KP / sub-lord analysis": "NOT COMPUTED - separate school.",
+      "western: Zodiacal Releasing": "NOT COMPUTED - materially convention-dependent (year length, loosing-of-the-bond handling, L2 restart rules) and no second implementation was available here to validate against. Reporting an unvalidated ZR timeline would be exactly the kind of false precision this method forbids.",
+      "western: Primary directions": "NOT COMPUTED - key/latitude conventions differ materially between schools.",
+      "western: Placidus house track": "cusps stored raw in the astronomical base for disclosure only; NOT used, and not permitted to add votes to the whole-sign Hellenistic cluster.",
+      "western: Modern outer planets / psychological astrology": "held in a separate optional track; contributes no votes.",
+      "ziwei: alternative schools (三合派 / 飞星派 / 钦天四化)": "NOT COMPUTED - each would place minor stars and read 四化 differently. Only the iztro default configuration is asserted, and it is a single implementation, so nothing here rises above MEDIUM confidence.",
+      "tibetan: Mewa (sme ba, 9-square)": "OMITTED - requires a lineage-specific anchor and counting direction that could not be validated here.",
+      "tibetan: Parkha (spar kha, 8 trigrams)": "OMITTED - gender-dependent counting rule and anchor could not be validated here.",
+      "tibetan: Five personal forces (srog / lus / dbang thang / klung rta / bla)": "OMITTED - the per-animal force tables could not be cross-checked against a second source in this environment.",
+      "tibetan: Annual relations and obstacle years (lo skag etc.)": "OMITTED - depends on the omitted Parkha/Mewa layer.",
+      "maya: day-sign personality meanings": "EXCLUDED - no named historical or living Maya source was reachable from this sandbox, so no symbolic overlay is attached to 11 Manik'. The calendar conversion stands on its own."
+    },
+    "barnum_policy": "Any statement that would fit most people regardless of chart (e.g. 'you have untapped potential', 'you can be both outgoing and reserved') is excluded by construction: every sentence in FINAL_READING.md must name a computed placement, degree, star, pillar or period. Sentences that could not be tied to a projection in SYNTHESIS.json were deleted rather than softened.",
+    "systems_contributing_zero_domain_votes": {
+      "maya": "0 votes - calendar conversion only.",
+      "tibetan": "0 votes - single element-animal year, and it duplicates the BaZi year pillar."
+    }
+  },
+  "grading_rules": {
+    "materially_prominent": "a cluster must have at least one HIGH-prominence projection, or at least three MEDIUM ones. Having merely some projection is not evidence.",
+    "direction": "a cluster asserts supportive or challenging only with >=2 concurring material projections and a 2:1 margin. Otherwise: prominent-but-undirected.",
+    "STRONG": "all three primary clusters materially prominent AND >=2 assert the same direction",
+    "MODERATE": ">=2 clusters materially prominent (with or without a shared direction)",
+    "WEAK": "exactly one cluster materially prominent",
+    "DIVERGENT": ">=2 materially prominent clusters point in opposite directions",
+    "INSUFFICIENT": "no cluster reaches material prominence",
+    "timing_MODERATE": "two primary clusters independently activate the same domain",
+    "timing_STRONG": "all three primary clusters activate the same domain",
+    "anti_stacking": "multiple techniques inside one cluster (e.g. BaZi Da Yun + Zi Wei decadal, or Vimshottari MD + AD) can never manufacture a convergence; they are collapsed to that cluster's single vote before counting."
+  }
+}

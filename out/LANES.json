@@ -1,0 +1,609 @@
+[
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari mahadasha",
+    "label": "Rahu MD",
+    "start": "2016-10-04T19:27:38.871556+05:30",
+    "end": "2034-10-05T07:27:38.871556+05:30",
+    "domains": [
+      "D7",
+      "D8"
+    ],
+    "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Mercury AD",
+    "start": "2024-09-16T13:09:38.871556+05:30",
+    "end": "2027-04-05T22:27:38.871556+05:30",
+    "domains": [
+      "D4",
+      "D7",
+      "D8"
+    ],
+    "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Ketu AD",
+    "start": "2027-04-05T22:27:38.871556+05:30",
+    "end": "2028-04-23T10:45:38.871556+05:30",
+    "domains": [
+      "D7",
+      "D8",
+      "D9"
+    ],
+    "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Venus AD",
+    "start": "2028-04-23T10:45:38.871556+05:30",
+    "end": "2031-04-24T04:45:38.871556+05:30",
+    "domains": [
+      "D3",
+      "D4",
+      "D7",
+      "D8",
+      "D9"
+    ],
+    "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Sun AD",
+    "start": "2031-04-24T04:45:38.871556+05:30",
+    "end": "2032-03-17T22:09:38.871556+05:30",
+    "domains": [
+      "D6",
+      "D7",
+      "D8"
+    ],
+    "basis": "Antardasha of Sun inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Sun occupies bhava 8 (Vrischika, neutral); and owns bhavas [5]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Moon AD",
+    "start": "2032-03-17T22:09:38.871556+05:30",
+    "end": "2033-09-16T19:09:38.871556+05:30",
+    "domains": [
+      "D5",
+      "D7",
+      "D8"
+    ],
+    "basis": "Antardasha of Moon inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Moon occupies bhava 6 (Kanya, neutral); and owns bhavas [4]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Rahu-Mars AD",
+    "start": "2033-09-16T19:09:38.871556+05:30",
+    "end": "2034-10-05T07:27:38.871556+05:30",
+    "domains": [
+      "D1",
+      "D7",
+      "D8"
+    ],
+    "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari mahadasha",
+    "label": "Jupiter MD",
+    "start": "2034-10-05T07:27:38.871556+05:30",
+    "end": "2050-10-05T07:27:38.871556+05:30",
+    "domains": [
+      "D3",
+      "D9"
+    ],
+    "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "jyotisha",
+    "layer": "Vimshottari antardasha",
+    "label": "Jupiter-Jupiter AD",
+    "start": "2034-10-05T07:27:38.871556+05:30",
+    "end": "2036-11-22T12:15:38.871556+05:30",
+    "domains": [
+      "D3",
+      "D9"
+    ],
+    "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]",
+    "rule": "TIMING-JY"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H2 (Gemini), year lord Mercury",
+    "start": "2025-11-21T16:37:00+05:30",
+    "end": "2026-11-21T16:37:00+05:30",
+    "domains": [
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H3 (Cancer), year lord Moon",
+    "start": "2026-11-21T16:37:00+05:30",
+    "end": "2027-11-21T16:37:00+05:30",
+    "domains": [
+      "D7",
+      "D8"
+    ],
+    "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H4 (Leo), year lord Sun",
+    "start": "2027-11-21T16:37:00+05:30",
+    "end": "2028-11-21T16:37:00+05:30",
+    "domains": [
+      "D4",
+      "D5"
+    ],
+    "basis": "age 27 -> whole-sign house 4 (Leo); lord of the year Sun sits natally in house 7 (Scorpio, peregrine (no major dignity in its own place))",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H5 (Virgo), year lord Mercury",
+    "start": "2028-11-21T16:37:00+05:30",
+    "end": "2029-11-21T16:37:00+05:30",
+    "domains": [
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H6 (Libra), year lord Venus",
+    "start": "2029-11-21T16:37:00+05:30",
+    "end": "2030-11-21T16:37:00+05:30",
+    "domains": [
+      "D1",
+      "D7",
+      "D9"
+    ],
+    "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H7 (Scorpio), year lord Mars",
+    "start": "2030-11-21T16:37:00+05:30",
+    "end": "2031-11-21T16:37:00+05:30",
+    "domains": [
+      "D4",
+      "D7",
+      "D9"
+    ],
+    "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H8 (Sagittarius), year lord Jupiter",
+    "start": "2031-11-21T16:37:00+05:30",
+    "end": "2032-11-21T16:37:00+05:30",
+    "domains": [
+      "D3",
+      "D7"
+    ],
+    "basis": "age 31 -> whole-sign house 8 (Sagittarius); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H9 (Capricorn), year lord Saturn",
+    "start": "2032-11-21T16:37:00+05:30",
+    "end": "2033-11-21T16:37:00+05:30",
+    "domains": [
+      "D1",
+      "D2",
+      "D9"
+    ],
+    "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H10 (Aquarius), year lord Saturn",
+    "start": "2033-11-21T16:37:00+05:30",
+    "end": "2034-11-21T16:37:00+05:30",
+    "domains": [
+      "D1",
+      "D2",
+      "D9"
+    ],
+    "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H11 (Pisces), year lord Jupiter",
+    "start": "2034-11-21T16:37:00+05:30",
+    "end": "2035-11-21T16:37:00+05:30",
+    "domains": [
+      "D3",
+      "D7"
+    ],
+    "basis": "age 34 -> whole-sign house 11 (Pisces); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "western",
+    "layer": "annual profection",
+    "label": "profection H12 (Aries), year lord Mars",
+    "start": "2035-11-21T16:37:00+05:30",
+    "end": "2036-11-21T16:37:00+05:30",
+    "domains": [
+      "D4",
+      "D7",
+      "D9"
+    ],
+    "basis": "age 35 -> whole-sign house 12 (Aries); lord of the year Mars sits natally in house 6 (Libra, detriment)",
+    "rule": "TIMING-W"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi Da Yun",
+    "label": "己丑 luck pillar",
+    "start": "2016-01-04T10:49:39.750396+05:30",
+    "end": "2026-01-03T21:01:39.750396+05:30",
+    "domains": [
+      "D2"
+    ],
+    "basis": "Da Yun 己丑 (Ji-Chou), ages 15.1-25.1; stem Ten God Qi Sha (Seven Killings) -> D2; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi Da Yun",
+    "label": "庚寅 luck pillar",
+    "start": "2026-01-03T21:01:39.750396+05:30",
+    "end": "2036-01-04T07:13:39.750396+05:30",
+    "domains": [
+      "D6",
+      "D8"
+    ],
+    "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "丙午 year (2026)",
+    "start": "2026-02-04T01:32:08.222000+05:30",
+    "end": "2027-02-04T07:16:18.638000+05:30",
+    "domains": [
+      "D3"
+    ],
+    "basis": "annual pillar 丙午 (Bing-Wu); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Ding = Pian Cai (Indirect Wealth) -> D3. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "丁未 year (2027)",
+    "start": "2027-02-04T07:16:18.638000+05:30",
+    "end": "2028-02-04T13:01:14.480000+05:30",
+    "domains": [
+      "D2",
+      "D3"
+    ],
+    "basis": "annual pillar 丁未 (Ding-Wei); stem Ten God Pian Cai (Indirect Wealth) -> D3; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "戊申 year (2028)",
+    "start": "2028-02-04T13:01:14.480000+05:30",
+    "end": "2029-02-03T18:50:46.252000+05:30",
+    "domains": [
+      "D2",
+      "D8"
+    ],
+    "basis": "annual pillar 戊申 (Wu-Shen); stem Ten God Zheng Guan (Direct Officer) -> D2; principal hidden stem Geng = Zheng Yin (Direct Resource) -> D8. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "己酉 year (2029)",
+    "start": "2029-02-03T18:50:46.252000+05:30",
+    "end": "2030-02-04T00:38:28.200000+05:30",
+    "domains": [
+      "D2",
+      "D8"
+    ],
+    "basis": "annual pillar 己酉 (Ji-You); stem Ten God Qi Sha (Seven Killings) -> D2; principal hidden stem Xin = Pian Yin (Indirect Resource) -> D8. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "庚戌 year (2030)",
+    "start": "2030-02-04T00:38:28.200000+05:30",
+    "end": "2031-02-04T06:28:17.805000+05:30",
+    "domains": [
+      "D2",
+      "D8"
+    ],
+    "basis": "annual pillar 庚戌 (Geng-Xu); stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "辛亥 year (2031)",
+    "start": "2031-02-04T06:28:17.805000+05:30",
+    "end": "2032-02-04T12:18:56.616000+05:30",
+    "domains": [
+      "D1",
+      "D8"
+    ],
+    "basis": "annual pillar 辛亥 (Xin-Hai); stem Ten God Pian Yin (Indirect Resource) -> D8; principal hidden stem Ren = Jie Cai (Rob Wealth) -> D1. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "壬子 year (2032)",
+    "start": "2032-02-04T12:18:56.616000+05:30",
+    "end": "2033-02-03T18:11:34.990000+05:30",
+    "domains": [
+      "D1"
+    ],
+    "basis": "annual pillar 壬子 (Ren-Zi); stem Ten God Jie Cai (Rob Wealth) -> D1; principal hidden stem Gui = Bi Jian (Peer) -> D1. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "癸丑 year (2033)",
+    "start": "2033-02-03T18:11:34.990000+05:30",
+    "end": "2034-02-04T00:11:09.248000+05:30",
+    "domains": [
+      "D1",
+      "D2"
+    ],
+    "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "甲寅 year (2034)",
+    "start": "2034-02-04T00:11:09.248000+05:30",
+    "end": "2035-02-04T06:01:33.338000+05:30",
+    "domains": [
+      "D6"
+    ],
+    "basis": "annual pillar 甲寅 (Jia-Yin); stem Ten God Shang Guan (Hurting Officer) -> D6; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "乙卯 year (2035)",
+    "start": "2035-02-04T06:01:33.338000+05:30",
+    "end": "2036-02-04T11:49:54.830000+05:30",
+    "domains": [
+      "D6"
+    ],
+    "basis": "annual pillar 乙卯 (Yi-Mao); stem Ten God Shi Shen (Eating God) -> D6; principal hidden stem Yi = Shi Shen (Eating God) -> D6. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "BaZi annual pillar",
+    "label": "丙辰 year (2036)",
+    "start": "2036-02-04T11:49:54.830000+05:30",
+    "end": "2037-02-03T17:41:36.728000+05:30",
+    "domains": [
+      "D2",
+      "D3"
+    ],
+    "basis": "annual pillar 丙辰 (Bing-Chen); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January.",
+    "rule": "TIMING-BZ"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei decadal",
+    "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+    "start": "2024-11-21T16:37:00+05:30",
+    "end": "2034-11-21T16:37:00+05:30",
+    "domains": [
+      "D9"
+    ],
+    "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty.",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2026: annual 命宫 = natal 田宅 palace",
+    "start": "2026-02-04T00:00:00+05:30",
+    "end": "2027-02-04T00:00:00+05:30",
+    "domains": [
+      "D5"
+    ],
+    "basis": "annual 命宫 on the natal 田宅 palace (bingwoo); annual 四化 ['fortunate', 'advisor', 'scholar', 'judge']; major stars in that palace: ['天同陷', '太阴不']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2026: annual 命宫 = natal 田宅 palace",
+    "start": "2026-02-04T00:00:00+05:30",
+    "end": "2027-02-04T00:00:00+05:30",
+    "domains": [
+      "D5"
+    ],
+    "basis": "annual 命宫 on the natal 田宅 palace (bingwoo); annual 四化 ['fortunate', 'advisor', 'scholar', 'judge']; major stars in that palace: ['天同陷', '太阴不']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2027: annual 命宫 = natal 官禄 palace",
+    "start": "2027-02-04T00:00:00+05:30",
+    "end": "2028-02-04T00:00:00+05:30",
+    "domains": [
+      "D2"
+    ],
+    "basis": "annual 命宫 on the natal 官禄 palace (dingwei); annual 四化 ['moon', 'fortunate', 'advisor', 'advocator']; major stars in that palace: ['武曲庙', '贪狼庙']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2028: annual 命宫 = natal 仆役 palace",
+    "start": "2028-02-04T00:00:00+05:30",
+    "end": "2029-02-04T00:00:00+05:30",
+    "domains": [
+      "D2"
+    ],
+    "basis": "annual 命宫 on the natal 仆役 palace (wushen); annual 四化 ['wolf', 'moon', 'helper', 'advisor']; major stars in that palace: ['太阳得', '巨门庙']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2029: annual 命宫 = natal 迁移 palace",
+    "start": "2029-02-04T00:00:00+05:30",
+    "end": "2030-02-04T00:00:00+05:30",
+    "domains": [
+      "D1"
+    ],
+    "basis": "annual 命宫 on the natal 迁移 palace (jiyou); annual 四化 ['general', 'wolf', 'sage', 'artist']; major stars in that palace: ['天相陷']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2030: annual 命宫 = natal 疾厄 palace",
+    "start": "2030-02-04T00:00:00+05:30",
+    "end": "2031-02-04T00:00:00+05:30",
+    "domains": [
+      "D7"
+    ],
+    "basis": "annual 命宫 on the natal 疾厄 palace (gengxu); annual 四化 ['sun', 'general', 'moon', 'fortunate']; major stars in that palace: ['天机利', '天梁庙']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2031: annual 命宫 = natal 财帛 palace",
+    "start": "2031-02-04T00:00:00+05:30",
+    "end": "2032-02-04T00:00:00+05:30",
+    "domains": [
+      "D3"
+    ],
+    "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2032: annual 命宫 = natal 子女 palace",
+    "start": "2032-02-04T00:00:00+05:30",
+    "end": "2033-02-04T00:00:00+05:30",
+    "domains": [
+      "D6"
+    ],
+    "basis": "annual 命宫 on the natal 子女 palace (renzi); annual 四化 ['sage', 'emperor', 'officer', 'general']; major stars in that palace: none",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2033: annual 命宫 = natal 夫妻 palace",
+    "start": "2033-02-04T00:00:00+05:30",
+    "end": "2034-02-04T00:00:00+05:30",
+    "domains": [
+      "D4"
+    ],
+    "basis": "annual 命宫 on the natal 夫妻 palace (guichou); annual 四化 ['rebel', 'advocator', 'moon', 'wolf']; major stars in that palace: none",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei decadal",
+    "label": "decadal 命宫 = natal 田宅 palace (壬午)",
+    "start": "2034-11-21T16:37:00+05:30",
+    "end": "2044-11-21T16:37:00+05:30",
+    "domains": [
+      "D5"
+    ],
+    "basis": "decadal 命宫 falls on the natal 田宅 palace (nominal ages 35-44); major stars there: ['天同陷', '太阴不']; decadal 四化 ['sage', 'emperor', 'officer', 'general']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty.",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2034: annual 命宫 = natal 兄弟 palace",
+    "start": "2034-02-04T00:00:00+05:30",
+    "end": "2035-02-04T00:00:00+05:30",
+    "domains": [
+      "D5"
+    ],
+    "basis": "annual 命宫 on the natal 兄弟 palace (jiayin); annual 四化 ['judge', 'rebel', 'general', 'sun']; major stars in that palace: none",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2035: annual 命宫 = natal 命宫 palace",
+    "start": "2035-02-04T00:00:00+05:30",
+    "end": "2036-02-04T00:00:00+05:30",
+    "domains": [
+      "D1"
+    ],
+    "basis": "annual 命宫 on the natal 命宫 palace (yimao); annual 四化 ['advisor', 'sage', 'emperor', 'moon']; major stars in that palace: ['廉贞平', '破军陷']",
+    "rule": "TIMING-ZW"
+  },
+  {
+    "cluster": "sinic",
+    "layer": "Zi Wei annual",
+    "label": "2036: annual 命宫 = natal 父母 palace",
+    "start": "2036-02-04T00:00:00+05:30",
+    "end": "2037-02-04T00:00:00+05:30",
+    "domains": [
+      "D5"
+    ],
+    "basis": "annual 命宫 on the natal 父母 palace (bingchen); annual 四化 ['fortunate', 'advisor', 'scholar', 'judge']; major stars in that palace: none",
+    "rule": "TIMING-ZW"
+  }
+]

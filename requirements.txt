@@ -1,0 +1,9 @@
+pyswisseph==2.10.3.2
+skyfield==1.55
+jplephem==2.24
+numpy==2.4.6
+tzdata==2026.3
+timezonefinder==8.3.0
+lunar_python==1.4.8
+convertdate==2.4.1
+py-iztro==0.1.5

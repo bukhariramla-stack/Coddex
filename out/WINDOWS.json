@@ -1,0 +1,1006 @@
+[
+  {
+    "domain": "D1",
+    "start": "2029-11-21T16:37:00+05:30",
+    "end": "2030-02-04T00:00:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H6 (Libra), year lord Venus",
+          "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei annual",
+          "label": "2029: annual 命宫 = natal 迁移 palace",
+          "basis": "annual 命宫 on the natal 迁移 palace (jiyou); annual 四化 ['general', 'wolf', 'sage', 'artist']; major stars in that palace: ['天相陷']"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D1",
+    "start": "2032-11-21T16:37:00+05:30",
+    "end": "2033-09-16T19:09:38.871556+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H9 (Capricorn), year lord Saturn",
+          "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi annual pillar",
+          "label": "壬子 year (2032)",
+          "basis": "annual pillar 壬子 (Ren-Zi); stem Ten God Jie Cai (Rob Wealth) -> D1; principal hidden stem Gui = Bi Jian (Peer) -> D1. Year boundary is the exact Li Chun instant, not 1 January."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D1",
+    "start": "2033-09-16T19:09:38.871556+05:30",
+    "end": "2034-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mars AD",
+          "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H9 (Capricorn), year lord Saturn",
+          "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi annual pillar",
+          "label": "癸丑 year (2033)",
+          "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D1",
+    "start": "2034-02-04T00:11:09.248000+05:30",
+    "end": "2034-10-05T07:27:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mars AD",
+          "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H10 (Aquarius), year lord Saturn",
+          "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D2",
+    "start": "2033-02-03T18:11:34.990000+05:30",
+    "end": "2034-02-04T00:00:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H9 (Capricorn), year lord Saturn",
+          "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi annual pillar",
+          "label": "癸丑 year (2033)",
+          "basis": "annual pillar 癸丑 (Gui-Chou); stem Ten God Bi Jian (Peer) -> D1; principal hidden stem Ji = Qi Sha (Seven Killings) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D3",
+    "start": "2026-02-04T01:32:08.222000+05:30",
+    "end": "2026-11-21T16:37:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H2 (Gemini), year lord Mercury",
+          "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi annual pillar",
+          "label": "丙午 year (2026)",
+          "basis": "annual pillar 丙午 (Bing-Wu); stem Ten God Zheng Cai (Direct Wealth) -> D3; principal hidden stem Ding = Pian Cai (Indirect Wealth) -> D3. Year boundary is the exact Li Chun instant, not 1 January."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D3",
+    "start": "2028-11-21T16:37:00+05:30",
+    "end": "2029-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H5 (Virgo), year lord Mercury",
+          "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D3",
+    "start": "2031-02-04T00:00:00+05:30",
+    "end": "2031-04-24T04:45:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei annual",
+          "label": "2031: annual 命宫 = natal 财帛 palace",
+          "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D3",
+    "start": "2031-11-21T16:37:00+05:30",
+    "end": "2032-02-04T00:00:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H8 (Sagittarius), year lord Jupiter",
+          "basis": "age 31 -> whole-sign house 8 (Sagittarius); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei annual",
+          "label": "2031: annual 命宫 = natal 财帛 palace",
+          "basis": "annual 命宫 on the natal 财帛 palace (xinhai); annual 四化 ['advocator', 'sun', 'artist', 'scholar']; major stars in that palace: ['紫微旺', '七杀平']"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D3",
+    "start": "2034-11-21T16:37:00+05:30",
+    "end": "2035-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Jupiter MD",
+          "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Jupiter-Jupiter AD",
+          "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H11 (Pisces), year lord Jupiter",
+          "basis": "age 34 -> whole-sign house 11 (Pisces); lord of the year Jupiter sits natally in house 2 (Gemini, detriment, retrograde)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D4",
+    "start": "2026-01-01T00:00:00+05:30",
+    "end": "2026-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mercury AD",
+          "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H2 (Gemini), year lord Mercury",
+          "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D4",
+    "start": "2028-04-23T10:45:38.871556+05:30",
+    "end": "2029-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H4 (Leo), year lord Sun",
+          "basis": "age 27 -> whole-sign house 4 (Leo); lord of the year Sun sits natally in house 7 (Scorpio, peregrine (no major dignity in its own place))"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D4",
+    "start": "2030-11-21T16:37:00+05:30",
+    "end": "2031-04-24T04:45:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H7 (Scorpio), year lord Mars",
+          "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D6",
+    "start": "2026-01-03T21:01:39.750396+05:30",
+    "end": "2026-11-21T16:37:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H2 (Gemini), year lord Mercury",
+          "basis": "age 25 -> whole-sign house 2 (Gemini); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D6",
+    "start": "2028-11-21T16:37:00+05:30",
+    "end": "2029-11-21T16:37:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H5 (Virgo), year lord Mercury",
+          "basis": "age 28 -> whole-sign house 5 (Virgo); lord of the year Mercury sits natally in house 7 (Scorpio, own bound)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D6",
+    "start": "2031-04-24T04:45:38.871556+05:30",
+    "end": "2032-03-17T22:09:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Sun AD",
+          "basis": "Antardasha of Sun inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Sun occupies bhava 8 (Vrischika, neutral); and owns bhavas [5]"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D7",
+    "start": "2026-11-21T16:37:00+05:30",
+    "end": "2027-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mercury AD",
+          "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H3 (Cancer), year lord Moon",
+          "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D7",
+    "start": "2029-11-21T16:37:00+05:30",
+    "end": "2030-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H6 (Libra), year lord Venus",
+          "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D7",
+    "start": "2030-02-04T00:38:28.200000+05:30",
+    "end": "2031-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H6 (Libra), year lord Venus",
+          "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei annual",
+          "label": "2030: annual 命宫 = natal 疾厄 palace",
+          "basis": "annual 命宫 on the natal 疾厄 palace (gengxu); annual 四化 ['sun', 'general', 'moon', 'fortunate']; major stars in that palace: ['天机利', '天梁庙']"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D7",
+    "start": "2031-02-04T00:00:00+05:30",
+    "end": "2032-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H7 (Scorpio), year lord Mars",
+          "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D8",
+    "start": "2026-01-03T21:01:39.750396+05:30",
+    "end": "2026-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mercury AD",
+          "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D8",
+    "start": "2026-11-21T16:37:00+05:30",
+    "end": "2027-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mercury AD",
+          "basis": "Antardasha of Mercury inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mercury occupies bhava 7 (Tula, neutral); and owns bhavas [3, 6]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H3 (Cancer), year lord Moon",
+          "basis": "age 26 -> whole-sign house 3 (Cancer); lord of the year Moon sits natally in house 6 (Libra, own face)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D8",
+    "start": "2027-11-21T16:37:00+05:30",
+    "end": "2030-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Ketu AD",
+          "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D8",
+    "start": "2030-02-04T00:38:28.200000+05:30",
+    "end": "2034-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        },
+        {
+          "layer": "BaZi annual pillar",
+          "label": "庚戌 year (2030)",
+          "basis": "annual pillar 庚戌 (Geng-Xu); stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Wu = Zheng Guan (Direct Officer) -> D2. Year boundary is the exact Li Chun instant, not 1 January."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D8",
+    "start": "2034-02-04T00:11:09.248000+05:30",
+    "end": "2034-10-05T07:27:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Rahu MD",
+          "basis": "Mahadasha of Rahu: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule)"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Mars AD",
+          "basis": "Antardasha of Mars inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Mars occupies bhava 6 (Kanya, neutral); and owns bhavas [1, 8]"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "BaZi Da Yun",
+          "label": "庚寅 luck pillar",
+          "basis": "Da Yun 庚寅 (Geng-Yin), ages 25.1-35.1; stem Ten God Zheng Yin (Direct Resource) -> D8; principal hidden stem Jia = Shang Guan (Hurting Officer) -> D6"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2027-04-05T22:27:38.871556+05:30",
+    "end": "2029-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Ketu AD",
+          "basis": "Antardasha of Ketu inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Ketu occupies bhava 9 (Dhanu); acting through its sign-dispositor Jupiter, which owns bhavas [9, 12] (declared node rule)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2029-11-21T16:37:00+05:30",
+    "end": "2030-02-04T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H6 (Libra), year lord Venus",
+          "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2030-02-04T00:38:28.200000+05:30",
+    "end": "2031-04-24T04:45:38.871556+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Rahu-Venus AD",
+          "basis": "Antardasha of Venus inside Rahu MD. MD lord: Rahu occupies bhava 3 (Mithuna); acting through its sign-dispositor Mercury, which owns bhavas [3, 6] (declared node rule). AD lord: Venus occupies bhava 9 (Dhanu, neutral); and owns bhavas [2, 7]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H6 (Libra), year lord Venus",
+          "basis": "age 29 -> whole-sign house 6 (Libra); lord of the year Venus sits natally in house 9 (Capricorn, triplicity (in sect))"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2031-04-24T04:45:38.871556+05:30",
+    "end": "2031-11-21T16:37:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H7 (Scorpio), year lord Mars",
+          "basis": "age 30 -> whole-sign house 7 (Scorpio); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2032-11-21T16:37:00+05:30",
+    "end": "2034-02-04T00:00:00+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H9 (Capricorn), year lord Saturn",
+          "basis": "age 32 -> whole-sign house 9 (Capricorn); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2034-02-04T00:11:09.248000+05:30",
+    "end": "2034-10-05T07:27:38.871556+05:30",
+    "clusters": [
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H10 (Aquarius), year lord Saturn",
+          "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2034-10-05T07:27:38.871556+05:30",
+    "end": "2034-11-21T16:37:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "sinic",
+      "western"
+    ],
+    "n_clusters": 3,
+    "strength": "STRONG",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Jupiter MD",
+          "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Jupiter-Jupiter AD",
+          "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H10 (Aquarius), year lord Saturn",
+          "basis": "age 33 -> whole-sign house 10 (Aquarius); lord of the year Saturn sits natally in house 1 (Taurus, own face, retrograde)"
+        }
+      ],
+      "sinic": [
+        {
+          "layer": "Zi Wei decadal",
+          "label": "decadal 命宫 = natal 福德 palace (辛巳)",
+          "basis": "decadal 命宫 falls on the natal 福德 palace (nominal ages 25-34); major stars there: ['天府得']; decadal 四化 ['advocator', 'sun', 'artist', 'scholar']. NOTE: iztro ranges are nominal (虚岁) ages; the ISO dates here are the corresponding birthday-to-birthday span and carry roughly a one-year convention uncertainty."
+        }
+      ]
+    }
+  },
+  {
+    "domain": "D9",
+    "start": "2035-11-21T16:37:00+05:30",
+    "end": "2036-01-01T00:00:00+05:30",
+    "clusters": [
+      "jyotisha",
+      "western"
+    ],
+    "n_clusters": 2,
+    "strength": "MODERATE",
+    "activations": {
+      "jyotisha": [
+        {
+          "layer": "Vimshottari mahadasha",
+          "label": "Jupiter MD",
+          "basis": "Mahadasha of Jupiter: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        },
+        {
+          "layer": "Vimshottari antardasha",
+          "label": "Jupiter-Jupiter AD",
+          "basis": "Antardasha of Jupiter inside Jupiter MD. MD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]. AD lord: Jupiter occupies bhava 2 (Vrishabha, neutral); and owns bhavas [9, 12]"
+        }
+      ],
+      "western": [
+        {
+          "layer": "annual profection",
+          "label": "profection H12 (Aries), year lord Mars",
+          "basis": "age 35 -> whole-sign house 12 (Aries); lord of the year Mars sits natally in house 6 (Libra, detriment)"
+        }
+      ]
+    }
+  }
+]

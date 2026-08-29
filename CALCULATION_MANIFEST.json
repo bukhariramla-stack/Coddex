@@ -1,0 +1,128 @@
+{
+  "generated_utc": "2026-08-29T05:49:13.767965+00:00",
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 09:26:23) [GCC 13.3.0]",
+    "platform": "Linux-6.18.44-fc-v22-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "node": "v22.22.2"
+  },
+  "packages": {
+    "aiodns": "4.0.4",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.3",
+    "aiosignal": "1.4.0",
+    "annotated-types": "0.8.0",
+    "attrs": "26.1.0",
+    "backports.zstd": "1.7.0",
+    "brotli": "1.2.0",
+    "certifi": "2026.7.22",
+    "cffi": "2.1.1",
+    "convertdate": "2.4.1",
+    "flatbuffers": "25.12.19",
+    "frozenlist": "1.8.0",
+    "h3": "4.5.0",
+    "idna": "3.19",
+    "jplephem": "2.24",
+    "lunar_python": "1.4.8",
+    "multidict": "6.7.1",
+    "numpy": "2.4.6",
+    "pminit": "1.3.2",
+    "propcache": "0.5.2",
+    "py-iztro": "0.1.5",
+    "pycares": "5.0.1",
+    "pycparser": "3.0",
+    "pydantic": "2.10.6",
+    "pydantic_core": "2.27.2",
+    "PyMeeus": "0.5.12",
+    "pyswisseph": "2.10.3.2",
+    "pythonmonkey": "1.1.0",
+    "sgp4": "2.27",
+    "skyfield": "1.55",
+    "timezonefinder": "8.3.0",
+    "timezonefinder-data": "1.2026.3",
+    "typing_extensions": "4.16.0",
+    "tzdata": "2026.3",
+    "yarl": "1.24.5"
+  },
+  "js_packages": {
+    "iztro": "2.6.0"
+  },
+  "swiss_ephemeris": {
+    "library_version": "2.10.03",
+    "ephemeris_path": "/home/user/Coddex/ephe",
+    "files": {
+      "de421.bsp": {
+        "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+        "bytes": 16788480
+      },
+      "seas_18.se1": {
+        "sha256": "a2cd8fc33807c78ca9a700c91c2e042258b12fc4796519e00781440b5ad8b2e2",
+        "bytes": 223004
+      },
+      "semo_18.se1": {
+        "sha256": "1ca07bd67c24374d77226180c20a4f9996cba013697894810518e7eb582ca4f7",
+        "bytes": 1304771
+      },
+      "sepl_18.se1": {
+        "sha256": "ca1393ceab3a44fbc895887cf789c68819ae6a1cbc9b22225872dbe4ccd99a66",
+        "bytes": 484061
+      }
+    },
+    "flags_used": "SEFLG_SWIEPH | SEFLG_SPEED (+ SEFLG_SIDEREAL for Jyotisha)"
+  },
+  "jpl_kernel": {
+    "file": "de421.bsp",
+    "note": "DE440/DE441 could not be fetched: naif.jpl.nasa.gov, ssd.jpl.nasa.gov and data.astropy.org are all blocked by this sandbox's egress policy (HTTP 403 on CONNECT). DE421 was obtained instead and IS a genuinely independent JPL ephemeris reached through a separate code path (Skyfield/jplephem, not Swiss Ephemeris). For a natal date in 2000 the DE421-vs-DE431 difference is far below every threshold used here. This substitution is disclosed rather than silently accepted."
+  },
+  "tzdata_iana_release": "2026c",
+  "source_checksums": {
+    "astro_base.py": "a183e1d830fe9db062afb8c4386d473bdd57300265e01314c0fc4f936493cfd7",
+    "bazi.py": "2830fd1288aeb3fbce43b574083884de1976a9d9527846b5d426abe14f23c993",
+    "build.py": "74272fd12258ba0da759993a9070692c97dbd7ec116cd8efbb767b5d0045ef45",
+    "chronology.py": "c7b1f3d66b095460500b21d526486719f6c88f396f74e8f76fe553b8331bf92f",
+    "common.py": "a44cf3ef2377931eca548743dfa6fab53f30bb752a17901b290fc22dbb9cb44a",
+    "jyotisha.py": "7b699a1920a177d2217a969d7d4636ff55b8efc8122f0cf69751e3a6baa7dd8e",
+    "markdown.py": "ca70a88b91d229778a086b997cf83a304e4e73baaaf180c011e9884ecb44d3e2",
+    "maya.py": "d80b29fd208b78e642e4b7ec80504e30dd528c69167c0a91eb009ca1c87422f9",
+    "pipeline.py": "2cb0d302adaa82dfe253c5d4c07729423423152096d880427bd5fd2b1769defe",
+    "reading.py": "eed9f60cc3463ed82d88eb0ef8a8b56495b2d62a8226b1afd88bcd61b9caeb9b",
+    "registry.py": "6f86ca6eaa5935347be6c7c17cc47be5c559343c4ac8af6d195d8c3d3a884462",
+    "render.py": "b45197cd935e58ce5a0efb079fcd8382cf9ba54c3f635bff87ed5f69a64ffa34",
+    "synthesis.py": "105152ecbda2226b9ef9ef7e80b54351ec38339e97b380652b241f255150ba0b",
+    "tibetan.py": "1e96323bf6ea19884e0e13bf24487a0e3105e2b47f21d92df1dba7ec1b5d56c8",
+    "verify.py": "576925343379937ce99f75a6e41021a52f5ac48a749bcfbe8fa6504edc1b3c8c",
+    "western.py": "9ef94ee4b3692fee8a018edea89f774838afae214e543fd4bd8dc7f6a2464e53",
+    "ziwei.py": "a7847386cdddb5a3ed7d5e49b59c25c3d542ca923282113950255f1735bf83fb"
+  },
+  "conventions": {
+    "zodiac_jyotisha": "sidereal",
+    "ayanamsha": "Lahiri (SE_SIDM_LAHIRI)",
+    "houses_jyotisha": "whole-sign (Parasari primary track)",
+    "nodes_jyotisha": "TRUE node (swe.TRUE_NODE) primary; MEAN node retained as alternative",
+    "zodiac_western": "tropical",
+    "houses_western": "whole-sign (Hellenistic primary track)",
+    "western_bodies": "seven traditional planets for the Hellenistic score; moderns in a separate optional track",
+    "dignity_table": "Dorothean triplicities; Egyptian bounds/terms; Chaldean decan faces",
+    "ephemeris_primary": "Swiss Ephemeris (SEFLG_SWIEPH) with sepl_18/semo_18/seas_18",
+    "ephemeris_validator": "JPL DE421 via Skyfield (independent code path and independent kernel)",
+    "positions": "geocentric apparent, true equinox of date, light-time + aberration + light-deflection as applied by each engine",
+    "bazi_day_boundary": "PRIMARY: 23:00 local rolls to the next day (traditional zi-shi rule). ALTERNATIVE: 00:00 civil-midnight rule retained.",
+    "bazi_time_basis": "PRIMARY: local apparent solar time (true solar time). ALTERNATIVE: civil clock time retained.",
+    "bazi_month_boundary": "astronomical sectional solar term (jieqi), Sun apparent tropical longitude crossings at 15-deg multiples offset by 45 deg",
+    "maya_correlation": "GMT 584283 (Goodman-Martinez-Thompson)",
+    "tibetan": "element-animal sexagenary year only, gated on Losar boundary check"
+  },
+  "independence_disclosure": {
+    "genuinely_independent": [
+      "Swiss Ephemeris (compressed JPL DE431) vs JPL DE421 via Skyfield - different kernels, different code, different authors.",
+      "Swiss Ephemeris swe_houses() Asc/MC vs a closed-form Asc/MC derived from Skyfield GAST and SE true obliquity - shares the Earth-rotation model, so it validates the angle derivation, not the rotation model. Disclosed as partial.",
+      "Four Pillars: an in-repo derivation from JDN arithmetic + Five-Tigers/Five-Rats rules, vs lunar_python's independent implementation, vs iztro's independent implementation.",
+      "Solar terms: SE Newton solve vs Skyfield/DE421 root find.",
+      "Maya: Long-Count path vs direct-JDN path inside convertdate (SAME library - a consistency check, NOT independent corroboration; labelled as such)."
+    ],
+    "NOT_independent": [
+      "py-iztro and canonical iztro run the SAME JavaScript library (py-iztro embeds it via PythonMonkey). They are ONE method. Agreement between them proves only that nothing was lost in serialisation.",
+      "convertdate's two Maya paths share one epoch constant."
+    ]
+  }
+}

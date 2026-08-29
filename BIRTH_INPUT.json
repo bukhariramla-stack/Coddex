@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "original_user_input": {
+    "date_of_birth": "21/11/2000",
+    "time_of_birth": "4:37 pm",
+    "time_certainty_statement": "100% certain",
+    "birthplace": "Nellore, Andhra Pradesh, India",
+    "gender": "Male",
+    "current_residence": "Chicago",
+    "calendar_statement": "not stated",
+    "dst_statement": "not stated"
+  },
+  "normalized": {
+    "calendar": "Gregorian (proleptic not required; date is post-1752 adoption in British India)",
+    "civil_date": "2000-11-21",
+    "civil_time_24h": "16:37:00",
+    "civil_datetime_local": "2000-11-21T16:37:00+05:30",
+    "utc_instant": "2000-11-21T11:07:00+00:00",
+    "iana_timezone": "Asia/Kolkata",
+    "utc_offset_seconds": 19800,
+    "dst_active": false,
+    "gender": "male",
+    "time_precision_seconds": 60,
+    "time_certainty_class": "exact_to_the_minute_user_asserted"
+  },
+  "location": {
+    "name": "Nellore, Sri Potti Sriramulu Nellore district, Andhra Pradesh, India",
+    "latitude_deg": 14.4426,
+    "longitude_deg": 79.9865,
+    "elevation_m": 18,
+    "coordinate_source": "city-centre gazetteer coordinates entered manually (no online geocoder reachable from this sandbox); district/hospital not supplied",
+    "coordinate_uncertainty_km": 8
+  },
+  "current_residence": {
+    "name": "Chicago, Illinois, USA",
+    "latitude_deg": 41.8781,
+    "longitude_deg": -87.6298,
+    "elevation_m": 181,
+    "iana_timezone": "America/Chicago",
+    "coordinate_source": "city-centre gazetteer coordinates entered manually"
+  },
+  "uncertainty_ensemble": {
+    "primary": {
+      "label": "stated certainty: recorded to the minute",
+      "offsets_seconds": [-60, 0, 60],
+      "rationale": "A time asserted as exact but written to whole-minute resolution carries at minimum a one-minute quantisation window. This is NOT a doubt about the user's statement; it is the resolution of the statement itself."
+    },
+    "secondary_robustness_probe": {
+      "label": "robustness probe (NOT the user's stated uncertainty)",
+      "offsets_seconds": [-300, 300],
+      "rationale": "Clock-setting error against civil time is common even on official records. Reported separately and never used to relabel the user's certainty."
+    }
+  }
+}
